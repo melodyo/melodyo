@@ -1,4 +1,5 @@
 import head from './configs/head'
+import modules from './configs/modules'
 import buildModules from './configs/buildModules'
 
 export default {
@@ -7,15 +8,9 @@ export default {
   head,
   loading: { color: '#fff' },
   css: [],
+  modules,
   plugins: [],
   buildModules,
-  modules: [
-    // Doc: https://axios.nuxtjs.org/usage
-    '@nuxtjs/axios',
-    '@nuxtjs/pwa',
-    // Doc: https://github.com/nuxt-community/dotenv-module
-    '@nuxtjs/dotenv'
-  ],
   /*
    ** Axios module configuration
    ** See https://axios.nuxtjs.org/options

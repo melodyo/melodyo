@@ -1,4 +1,5 @@
 import head from './configs/head'
+import buildModules from './configs/buildModules'
 
 export default {
   mode: 'spa',
@@ -7,15 +8,7 @@ export default {
   loading: { color: '#fff' },
   css: [],
   plugins: [],
-  buildModules: [
-    // Doc: https://github.com/nuxt-community/eslint-module
-    '@nuxtjs/eslint-module',
-    // Doc: https://github.com/nuxt-community/stylelint-module
-    '@nuxtjs/stylelint-module'
-  ],
-  /*
-   ** Nuxt.js modules
-   */
+  buildModules,
   modules: [
     // Doc: https://axios.nuxtjs.org/usage
     '@nuxtjs/axios',

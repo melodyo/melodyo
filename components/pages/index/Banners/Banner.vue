@@ -17,12 +17,12 @@
 				<i class="fa fa-play" />
 			</a>
 			<div class="banner-one__moc">
-				<!-- <img
-          src="~assets/images/resources/banner-moc-1-1.png"
-          class="wow fadeInUp"
-          data-wow-duration="1500ms"
-          alt=""
-        /> -->
+				<img
+					src="~assets/images/resources/banner-moc-1-1.png"
+					class="wow fadeInUp"
+					data-wow-duration="1500ms"
+					alt=""
+				/>
 			</div>
 			<div class="row">
 				<div class="col-lg-7">

@@ -3,17 +3,20 @@
 		<banner />
 		<service />
 		<category />
+		<fun-fact />
 	</div>
 </template>
 
 <script>
 import Banner from '~/components/pages/index/Banners/Banner.vue'
+import FunFact from '~/components/pages/index/FunFact/FunFact.vue'
 import Service from '~/components/pages/index/Service/Service.vue'
 import Category from '~/components/pages/index/Category/Category.vue'
 
 export default {
 	components: {
 		Banner,
+		FunFact,
 		Service,
 		Category
 	}

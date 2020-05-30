@@ -88,3 +88,10 @@ sw.*
 
 # Vim swap files
 *.swp
+
+
+# Archive Files
+*.zip
+*.rar
+*.tar*
+*.7zip

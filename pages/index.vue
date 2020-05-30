@@ -7,10 +7,12 @@
 		<feature />
 		<pricing />
 		<testimonials />
+		<brand />
 	</div>
 </template>
 
 <script>
+import Brand from '~/components/pages/index/Brand/Brand.vue'
 import Banner from '~/components/pages/index/Banners/Banner.vue'
 import FunFact from '~/components/pages/index/FunFact/FunFact.vue'
 import Feature from '~/components/pages/index/Feature/Feature.vue'
@@ -21,6 +23,7 @@ import Testimonials from '~/components/pages/index/Testimonials/Testimonials.vue
 
 export default {
 	components: {
+		Brand,
 		Banner,
 		FunFact,
 		Feature,

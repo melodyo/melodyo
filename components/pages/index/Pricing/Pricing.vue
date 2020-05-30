@@ -97,7 +97,7 @@
 					</div>
 				</div>
 
-				<div id="year">
+				<div v-show="false" id="year">
 					<div class="row">
 						<div class="col-lg-4 animated fadeInLeft">
 							<div class="pricing-one__single">

@@ -5,6 +5,7 @@
 		<category />
 		<fun-fact />
 		<feature />
+		<pricing />
 	</div>
 </template>
 
@@ -13,6 +14,7 @@ import Banner from '~/components/pages/index/Banners/Banner.vue'
 import FunFact from '~/components/pages/index/FunFact/FunFact.vue'
 import Feature from '~/components/pages/index/Feature/Feature.vue'
 import Service from '~/components/pages/index/Service/Service.vue'
+import Pricing from '~/components/pages/index/Pricing/Pricing.vue'
 import Category from '~/components/pages/index/Category/Category.vue'
 
 export default {
@@ -21,6 +23,7 @@ export default {
 		FunFact,
 		Feature,
 		Service,
+		Pricing,
 		Category
 	}
 }

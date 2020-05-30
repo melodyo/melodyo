@@ -6,6 +6,7 @@
 		<fun-fact />
 		<feature />
 		<pricing />
+		<testimonials />
 	</div>
 </template>
 
@@ -16,6 +17,7 @@ import Feature from '~/components/pages/index/Feature/Feature.vue'
 import Service from '~/components/pages/index/Service/Service.vue'
 import Pricing from '~/components/pages/index/Pricing/Pricing.vue'
 import Category from '~/components/pages/index/Category/Category.vue'
+import Testimonials from '~/components/pages/index/Testimonials/Testimonials.vue'
 
 export default {
 	components: {
@@ -24,7 +26,8 @@ export default {
 		Feature,
 		Service,
 		Pricing,
-		Category
+		Category,
+		Testimonials
 	}
 }
 </script>

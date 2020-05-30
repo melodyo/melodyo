@@ -48,19 +48,19 @@
 						class="cta-two__images d-flex justify-content-end align-items-end flex-column"
 					>
 						<img
-							src="assets/images/resources/cta-2-moc-1.png"
+							src="~assets/images/resources/cta-2-moc-1.png"
 							class="wow fadeInUp"
 							data-wow-duration="1500ms"
 							alt=""
 						/>
 						<img
-							src="assets/images/resources/cta-2-moc-2.png"
+							src="~assets/images/resources/cta-2-moc-2.png"
 							class="wow fadeInUp"
 							data-wow-duration="1500ms"
 							alt=""
 						/>
 						<img
-							src="assets/images/resources/cta-2-moc-3.png"
+							src="~assets/images/resources/cta-2-moc-3.png"
 							class="wow fadeInUp"
 							data-wow-duration="1500ms"
 							alt=""

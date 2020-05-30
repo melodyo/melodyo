@@ -1,13 +1,6 @@
 <template>
   <div>
-    <!-- <div class="preloader">
-      <img
-        src="~assets/images/loader.png"
-        width="75"
-        class="preloader__image"
-        alt=""
-      />
-    </div> -->
+    <pre-loader />
 
     <div class="page-wrapper">
       <navbar />
@@ -38,8 +31,9 @@
 
 <script>
 import Navbar from '~/components/layouts/Navbar.vue'
+import PreLoader from '~/components/layouts/PreLoader.vue'
 
 export default {
-  components: { Navbar }
+  components: { Navbar, PreLoader }
 }
 </script>

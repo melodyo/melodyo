@@ -1,19 +1,19 @@
 <template>
 	<section class="cta-one">
 		<img
-			src="assets/images/shapes/cta-1-shape-1.png"
+			src="~assets/images/shapes/cta-1-shape-1.png"
 			class="cta-one__bg-shape-1"
 			alt=""
 		/>
 		<img
-			src="assets/images/shapes/cta-1-shape-2.png"
+			src="~assets/images/shapes/cta-1-shape-2.png"
 			class="cta-one__bg-shape-2"
 			alt=""
 		/>
 		<div class="container">
 			<div class="cta-one__moc wow fadeInLeft" data-wow-duration="1500ms">
 				<img
-					src="assets/images/resources/cta-1-moc-1.png"
+					src="~assets/images/resources/cta-1-moc-1.png"
 					class="cta-one__moc-img"
 					alt=""
 				/>

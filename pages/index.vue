@@ -10,6 +10,7 @@
 		<brand />
 		<team />
 		<videos />
+		<mockup />
 	</div>
 </template>
 
@@ -17,6 +18,7 @@
 import Team from '~/components/pages/index/Team/Team.vue'
 import Brand from '~/components/pages/index/Brand/Brand.vue'
 import Videos from '~/components/pages/index/Video/Video.vue'
+import Mockup from '~/components/pages/index/Mockups/Mockup.vue'
 import Banner from '~/components/pages/index/Banners/Banner.vue'
 import FunFact from '~/components/pages/index/FunFact/FunFact.vue'
 import Feature from '~/components/pages/index/Feature/Feature.vue'
@@ -28,6 +30,7 @@ import Testimonials from '~/components/pages/index/Testimonials/Testimonials.vue
 export default {
 	components: {
 		Team,
+		Mockup,
 		Videos,
 		Brand,
 		Banner,

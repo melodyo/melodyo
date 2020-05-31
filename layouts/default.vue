@@ -3,8 +3,9 @@
 		<pre-loader />
 
 		<div class="page-wrapper">
-			<navbar />
+			<navbar-layout />
 			<nuxt />
+			<footer-layout />
 		</div>
 
 		<a href="#" data-target="html" class="scroll-to-target scroll-to-top">
@@ -30,10 +31,11 @@
 </template>
 
 <script>
-import Navbar from '~/components/layouts/Navbar.vue'
+import NavbarLayout from '~/components/layouts/Navbar.vue'
+import FooterLayout from '~/components/layouts/Footer.vue'
 import PreLoader from '~/components/layouts/PreLoader.vue'
 
 export default {
-	components: { Navbar, PreLoader }
+	components: { NavbarLayout, FooterLayout, PreLoader }
 }
 </script>

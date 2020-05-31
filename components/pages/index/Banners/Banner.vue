@@ -27,12 +27,6 @@
 			<div class="row">
 				<div class="col-lg-7">
 					<div class="banner-one__content">
-						<form action="#" class="banner-one__mc-form">
-							<input type="text" placeholder="Email address" name="email" />
-							<button type="submit" class="thm-btn banner-one__mc-btn">
-								<span>Free Trial</span>
-							</button>
-						</form>
 						<h3>
 							Manage Your <br />
 							Project with <br />
@@ -42,9 +36,9 @@
 							Nulla facilisi. Proin felis neque, suscipit egestas erat a <br />
 							tincidunt finibus magna consectetur lacus.
 						</p>
-						<a href="#" class="thm-btn banner-one__btn"
-							><span>Discover More</span></a
-						>
+						<a href="#" class="thm-btn banner-one__btn">
+							<span>Discover More</span>
+						</a>
 					</div>
 				</div>
 			</div>

@@ -1,4 +1,5 @@
 import css from './configs/css'
+import i18n from './configs/i18n'
 import head from './configs/head'
 import axios from './configs/axios'
 import build from './configs/build'
@@ -10,6 +11,7 @@ export default {
 	mode: 'spa',
 
 	css,
+	i18n,
 	head,
 	loading: { color: '#fff' },
 	axios,

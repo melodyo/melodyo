@@ -9,6 +9,7 @@
 		<mockup />
 		<videos />
 		<faq />
+		<download />
 	</div>
 </template>
 
@@ -21,6 +22,7 @@ import Banner from '~/components/pages/index/Banners/Banner.vue'
 import FunFact from '~/components/pages/index/FunFact/FunFact.vue'
 import Service from '~/components/pages/index/Service/Service.vue'
 import Category from '~/components/pages/index/Category/Category.vue'
+import Download from '~/components/pages/index/Downloads/Download.vue'
 import Testimonials from '~/components/pages/index/Testimonials/Testimonials.vue'
 
 export default {
@@ -33,6 +35,7 @@ export default {
 		FunFact,
 		Service,
 		Category,
+		Download,
 		Testimonials
 	}
 }

@@ -7,14 +7,14 @@ import modules from './configs/modules'
 import buildModules from './configs/buildModules'
 
 export default {
-  mode: 'spa',
+	mode: 'spa',
 
-  css,
-  head,
-  loading: { color: '#fff' },
-  axios,
-  build,
-  modules,
-  plugins,
-  buildModules
+	css,
+	head,
+	loading: { color: '#fff' },
+	axios,
+	build,
+	modules,
+	plugins,
+	buildModules
 }

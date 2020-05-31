@@ -11,10 +11,12 @@
 		<team />
 		<videos />
 		<mockup />
+		<faq />
 	</div>
 </template>
 
 <script>
+import Faq from '~/components/pages/index/Faqs/Faq.vue'
 import Team from '~/components/pages/index/Team/Team.vue'
 import Brand from '~/components/pages/index/Brand/Brand.vue'
 import Videos from '~/components/pages/index/Video/Video.vue'
@@ -29,6 +31,7 @@ import Testimonials from '~/components/pages/index/Testimonials/Testimonials.vue
 
 export default {
 	components: {
+		Faq,
 		Team,
 		Mockup,
 		Videos,

@@ -2,15 +2,12 @@
 	<section class="service-one">
 		<div class="container">
 			<div class="block-title text-center">
-				<p>Feature List</p>
-				<h3>
-					Appton Providing You <br />
-					Best Features
-				</h3>
+				<p v-text="$t('pages.index.services.title')" />
+				<h3 v-html="$t('pages.index.services.title')" />
 			</div>
 			<div class="row">
 				<div
-					v-for="(service, index) in $t('pages.index.services')"
+					v-for="(service, index) in $t('pages.index.services.items')"
 					:key="index"
 					class="col-lg-3 col-md-6 wow"
 					:class="service.animation"

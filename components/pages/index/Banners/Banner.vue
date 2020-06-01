@@ -8,14 +8,7 @@
 		<div class="banner-one__bg" />
 		<div class="container">
 			<banner-video />
-			<div class="banner-one__moc">
-				<img
-					src="~assets/images/resources/banner-moc-1-1.png"
-					class="wow fadeInUp"
-					data-wow-duration="1500ms"
-					alt=""
-				/>
-			</div>
+			<banner-mockup />
 			<banner-content />
 		</div>
 	</section>
@@ -23,10 +16,11 @@
 
 <script>
 import BannerVideo from '~/components/pages/index/Banners/BannerVideo.vue'
+import BannerMockup from '~/components/pages/index/Banners/BannerMockup.vue'
 import BannerContent from '~/components/pages/index/Banners/BannerContent.vue'
 
 export default {
-	components: { BannerVideo, BannerContent }
+	components: { BannerVideo, BannerMockup, BannerContent }
 }
 </script>
 

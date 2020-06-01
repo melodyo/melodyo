@@ -36,6 +36,14 @@ import FooterLayout from '~/components/layouts/Footer.vue'
 import PreLoader from '~/components/layouts/PreLoader.vue'
 
 export default {
-	components: { NavbarLayout, FooterLayout, PreLoader }
+	components: { NavbarLayout, FooterLayout, PreLoader },
+	head() {
+		return {
+			htmlAttrs: {
+				lang: this.$i18n.locale,
+				dir: this.$i18n.locale === 'fa' ? 'rtl' : 'ltr'
+			}
+		}
+	}
 }
 </script>

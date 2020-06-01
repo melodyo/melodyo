@@ -11,7 +11,7 @@ export default {
 			file: 'en/main.js'
 		}
 	],
-	seo: false,
+	seo: true,
 	lazy: true,
 	langDir: 'lang/',
 	defaultLocale: 'en',

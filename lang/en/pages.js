@@ -5,6 +5,32 @@ export default {
 			subtitle:
 				'Nulla facilisi. Proin felis neque, suscipit egestas erat a <br /> tincidunt finibus magna consectetur lacus.',
 			discover: 'Discover More'
-		}
+		},
+		services: [
+			{
+				title: 'Easy to Edit',
+				animation: 'fadeInLeft',
+				description: 'Lorem ipsum is are many variations of pass majy.',
+				icon: 'apton-icon-computer-graphic'
+			},
+			{
+				title: 'Fully Secure',
+				animation: 'fadeInDown',
+				description: 'Lorem ipsum is are many variations of pass majy.',
+				icon: 'apton-icon-development'
+			},
+			{
+				title: 'Manage User',
+				animation: 'fadeInUp',
+				description: 'Lorem ipsum is are many variations of pass majy.',
+				icon: 'apton-icon-development1'
+			},
+			{
+				title: 'Free Trial',
+				animation: 'fadeInRight',
+				description: 'Lorem ipsum is are many variations of pass majy.',
+				icon: 'apton-icon-responsive'
+			}
+		]
 	}
 }

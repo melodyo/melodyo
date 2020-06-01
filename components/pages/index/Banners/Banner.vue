@@ -1,3 +1,4 @@
+/* eslint-disable vue/no-v-html */
 <template>
 	<section class="banner-one">
 		<img
@@ -5,10 +6,7 @@
 			class="banner-one__bg-shape-1"
 			alt=""
 		/>
-		<div
-			class="banner-one__bg"
-			style="background-image: url(~assets/images/resources/banner-image-1-1.jpg);"
-		/>
+		<div class="banner-one__bg" />
 		<div class="container">
 			<a
 				href="https://www.youtube.com/watch?v=Kl5B6MBAntI"
@@ -43,4 +41,8 @@
 export default {}
 </script>
 
-<style></style>
+<style lang="scss" scoped>
+.banner-one__bg {
+	background-image: url(~assets/images/resources/banner-image-1-1.jpg);
+}
+</style>

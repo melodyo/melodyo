@@ -1,0 +1,46 @@
+@font-face {
+	font-family: 'dana VF';
+	src: url('~assets/fonts/dana/dana2webGX.woff') format('woff-variations'),
+		url('~assets/fonts/dana/dana2webGX.woff') format('woff');
+	font-display: fallback;
+}
+
+@font-face {
+	font-family: dana;
+	font-style: normal;
+	font-weight: 300;
+	src: url('~assets/fonts/dana/eot/dana-light.eot');
+	src: url('~assets/fonts/dana/eot/dana-light.eot?#iefix')
+			format('embedded-opentype'),
+		url('~assets/fonts/dana/woff2/dana-light.woff2') format('woff2'),
+		url('~assets/fonts/dana/woff/dana-light.woff') format('woff');
+}
+@font-face {
+	font-family: dana;
+	font-style: normal;
+	font-weight: bold;
+	src: url('~assets/fonts/dana/eot/dana-bold.eot');
+	src: url('~assets/fonts/dana/eot/dana-bold.eot?#iefix')
+			format('embedded-opentype'),
+		url('~assets/fonts/dana/woff2/dana-bold.woff2') format('woff2'),
+		url('~assets/fonts/dana/woff/dana-bold.woff') format('woff');
+}
+@font-face {
+	font-family: dana;
+	font-style: normal;
+	font-weight: normal;
+	src: url('~assets/fonts/dana/eot/dana-regular.eot');
+	src: url('~assets/fonts/dana/eot/dana-regular.eot?#iefix')
+			format('embedded-opentype'),
+		url('~assets/fonts/dana/woff2/dana-regular.woff2') format('woff2'),
+		url('~assets/fonts/dana/woff/dana-regular.woff') format('woff');
+}
+
+body {
+	font-family: dana, tahoma;
+}
+@supports (font-variation-settings: normal) {
+	body {
+		font-family: 'dana VF', tahoma;
+	}
+}

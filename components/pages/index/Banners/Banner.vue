@@ -8,7 +8,7 @@
 		<div
 			class="banner-one__bg"
 			style="background-image: url(~assets/images/resources/banner-image-1-1.jpg);"
-		></div>
+		/>
 		<div class="container">
 			<a
 				href="https://www.youtube.com/watch?v=Kl5B6MBAntI"
@@ -27,24 +27,11 @@
 			<div class="row">
 				<div class="col-lg-7">
 					<div class="banner-one__content">
-						<form action="#" class="banner-one__mc-form">
-							<input type="text" placeholder="Email address" name="email" />
-							<button type="submit" class="thm-btn banner-one__mc-btn">
-								<span>Free Trial</span>
-							</button>
-						</form>
-						<h3>
-							Manage Your <br />
-							Project with <br />
-							Application
-						</h3>
-						<p>
-							Nulla facilisi. Proin felis neque, suscipit egestas erat a <br />
-							tincidunt finibus magna consectetur lacus.
-						</p>
-						<a href="#" class="thm-btn banner-one__btn"
-							><span>Discover More</span></a
-						>
+						<h3 v-html="$t('pages.index.banner.title')" />
+						<p v-html="$t('pages.index.banner.subtitle')" />
+						<a href="#" class="thm-btn banner-one__btn">
+							<span v-text="$t('pages.index.banner.discover')" />
+						</a>
 					</div>
 				</div>
 			</div>

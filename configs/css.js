@@ -9,6 +9,7 @@ export default [
 	'assets/css/owl.theme.default.min.css',
 	'assets/css/swiper.min.css',
 	'assets/css/style.css',
-	'assets/css/responsive.css'
+	'assets/css/responsive.css',
+	'assets/scss/fonts.scss'
 	// 'assets/css/apton-icons.css'
 ]

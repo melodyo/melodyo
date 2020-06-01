@@ -8,12 +8,7 @@
 		/>
 		<div class="banner-one__bg" />
 		<div class="container">
-			<a
-				href="https://www.youtube.com/watch?v=Kl5B6MBAntI"
-				class="banner-one__video video-popup"
-			>
-				<i class="fa fa-play" />
-			</a>
+			<banner-video />
 			<div class="banner-one__moc">
 				<img
 					src="~assets/images/resources/banner-moc-1-1.png"
@@ -38,7 +33,11 @@
 </template>
 
 <script>
-export default {}
+import BannerVideo from '~/components/pages/index/Banners/BannerVideo.vue'
+
+export default {
+	components: { BannerVideo }
+}
 </script>
 
 <style lang="scss" scoped>

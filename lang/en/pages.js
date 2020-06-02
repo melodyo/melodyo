@@ -79,8 +79,8 @@ export default {
 			]
 		},
 		testimonials: {
-			title: '',
-			subtitle: '',
+			title: '	What Our Customers Are <br /> Talking About',
+			subtitle: 'Our Testimonials',
 			details: [
 				{
 					image: 'mohammad-motamedi',

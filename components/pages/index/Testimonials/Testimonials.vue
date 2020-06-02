@@ -12,43 +12,10 @@
 				<div class="col-xl-6 d-flex">
 					<div class="my-auto">
 						<div class="block-title text-left">
-							<p>Our Testimonials</p>
-							<h3>
-								What Our Customers Are <br />
-								Talking About
-							</h3>
+							<p v-text="$t('pages.index.testimonials.subtitle')" />
+							<h3 v-html="$t('pages.index.testimonials.title')" />
 						</div>
-
-						<div class="testimonials-one__carousel">
-							<div class="swiper-wrapper">
-								<div
-									v-for="(testimonial, index) in $t(
-										'pages.index.testimonials.details'
-									)"
-									:key="index"
-									class="swiper-slide"
-								>
-									<div class="testimonials-one__single">
-										<p class="testimonials-one__text">
-											This is due to their excellent service, competitive
-											pricing and customer support. It’s throughly refresing to
-											get such a personal touch. Duis aute irure dolor in repre
-											henderit in voluptate velit esse cillum dolore eu fugiat
-											nulla pariatur.
-										</p>
-
-										<h3
-											class="testimonials-one__title"
-											v-text="testimonial.name"
-										/>
-									</div>
-								</div>
-							</div>
-
-							<div class="testimonials-one__pagination-wrap">
-								<div class="swiper-pagination" />
-							</div>
-						</div>
+						<testimonials-carousel />
 					</div>
 				</div>
 			</div>
@@ -60,8 +27,10 @@
 import Swiper from 'swiper'
 import TestimonialsQoute from '~/components/pages/index/Testimonials/TestimonialsQoute.vue'
 import TestimonialsImages from '~/components/pages/index/Testimonials/TestimonialsImages.vue'
+import TestimonialsCarousel from '~/components/pages/index/Testimonials/TestimonialsCarousel.vue'
+
 export default {
-	components: { TestimonialsQoute, TestimonialsImages },
+	components: { TestimonialsQoute, TestimonialsImages, TestimonialsCarousel },
 	data: () => ({ testiOneThumb: null, testiOne: null }),
 	mounted() {
 		this.testiOneThumb = new Swiper('.testimonials-one__thumb-carousel', {
@@ -97,5 +66,3 @@ export default {
 	}
 }
 </script>
-
-<style></style>

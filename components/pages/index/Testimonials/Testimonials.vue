@@ -4,11 +4,7 @@
 			<div class="row">
 				<div class="col-xl-6">
 					<div class="testimonials-one__thumb-carousel-wrap">
-						<div class="testimonials-one__icon">
-							<div class="testimonials-one__icon-inner">
-								<img src="~assets/images/shapes/testi-qoute-1-1.png" alt="" />
-							</div>
-						</div>
+						<testimonials-qoute />
 
 						<div class="testimonials-one__thumb-carousel">
 							<div class="swiper-wrapper">
@@ -77,7 +73,9 @@
 
 <script>
 import Swiper from 'swiper'
+import TestimonialsQoute from '~/components/pages/index/Testimonials/TestimonialsQoute.vue'
 export default {
+	components: { TestimonialsQoute },
 	data: () => ({ testiOneThumb: null, testiOne: null }),
 	mounted() {
 		this.testiOneThumb = new Swiper('.testimonials-one__thumb-carousel', {

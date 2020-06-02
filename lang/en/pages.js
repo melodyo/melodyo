@@ -38,7 +38,15 @@ export default {
 		},
 		category: {
 			title: 'Powerful Application for <br /> Your Projects',
-			subtitle: 'Best Application'
+			subtitle: 'Best Application',
+			description:
+				'Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.',
+			discover: 'Discover More',
+			items: [
+				'Refresing to get such a personal touch.',
+				'Duis aute irure dolor in reprehenderit in voluptate.',
+				'Velit esse cillum dolore eu fugiat nulla pariatur.'
+			]
 		}
 	}
 }

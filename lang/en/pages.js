@@ -35,6 +35,10 @@ export default {
 					icon: 'apton-icon-responsive'
 				}
 			]
+		},
+		category: {
+			title: 'Powerful Application for <br /> Your Projects',
+			subtitle: 'Best Application'
 		}
 	}
 }

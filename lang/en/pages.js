@@ -50,7 +50,33 @@ export default {
 		},
 		team: {
 			title: 'Team Members',
-			subtitle: 'Expert People'
+			subtitle: 'Expert People',
+			members: [
+				{
+					name: 'Hamid Nasr',
+					bio: 'FullStack Developer',
+					image: 'hamidne',
+					socials: [
+						{
+							icon: 'fab fa-linkedin',
+							link: 'https://www.linkedin.com/in/hamidne/'
+						},
+						{ icon: 'fab fa-github', link: 'https://github.com/hamidne' }
+					]
+				},
+				{
+					name: 'Mohammad Nasr',
+					bio: 'Flutter Developer',
+					image: 'mohammadne',
+					socials: [
+						{
+							icon: 'fab fa-linkedin',
+							link: 'https://www.linkedin.com/in/mohammadne/'
+						},
+						{ icon: 'fab fa-github', link: 'https://github.com/mohammadne' }
+					]
+				}
+			]
 		}
 	}
 }

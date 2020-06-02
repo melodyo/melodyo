@@ -1,0 +1,7 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BannerBackground.vue should render page 1`] = `
+"<div><img src=\\"~assets/images/shapes/banner-shape-1-1.png\\" alt=\\"\\" class=\\"banner-one__bg-shape-1\\">
+  <div class=\\"banner-one__bg\\"></div>
+</div>"
+`;

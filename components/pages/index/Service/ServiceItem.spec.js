@@ -3,7 +3,16 @@ import ServiceItem from './ServiceItem.vue'
 
 /* #region  Test setup */
 const factory = () => {
-	return shallowMount(ServiceItem)
+	return shallowMount(ServiceItem, {
+		propsData: {
+			item: {
+				animation: '',
+				icon: '',
+				title: '',
+				description: ''
+			}
+		}
+	})
 }
 /* #endregion */
 

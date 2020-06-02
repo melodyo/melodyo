@@ -50,7 +50,21 @@ export default {
 		},
 		team: {
 			title: 'Team Members',
-			subtitle: 'Expert People'
+			subtitle: 'Expert People',
+			members: [
+				{
+					name: 'Hamid Nasr',
+					bio: 'FullStack Developer',
+					image: 'hamidne',
+					socials: [{ icon: '', link: '' }]
+				},
+				{
+					name: 'Mohammad Nasr',
+					bio: 'Flutter Developer',
+					image: 'mohammadne',
+					socials: [{ icon: '', link: '' }]
+				}
+			]
 		}
 	}
 }

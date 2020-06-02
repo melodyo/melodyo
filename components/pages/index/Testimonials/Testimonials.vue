@@ -1,7 +1,7 @@
 <template>
 	<section class="testimonials-one">
 		<div class="container">
-			<div class="row ">
+			<div class="row">
 				<div class="col-xl-6">
 					<div class="testimonials-one__thumb-carousel-wrap">
 						<div class="testimonials-one__icon">
@@ -15,7 +15,7 @@
 								<div class="swiper-slide">
 									<div class="testimonials-one__image">
 										<img
-											src="~assets/images/resources/testi-1-1.jpg"
+											src="~/assets/images/testimonials/mohammad-motamedi.jpg"
 											alt="Awesome Image"
 										/>
 									</div>
@@ -24,7 +24,7 @@
 								<div class="swiper-slide">
 									<div class="testimonials-one__image">
 										<img
-											src="~assets/images/resources/testi-1-3.jpg"
+											src="~/assets/images/testimonials/arya-aziminejad.jpg"
 											alt="Awesome Image"
 										/>
 									</div>
@@ -33,7 +33,7 @@
 								<div class="swiper-slide">
 									<div class="testimonials-one__image">
 										<img
-											src="~assets/images/resources/testi-1-2.jpg"
+											src="~/assets/images/testimonials/mohammad-reza-shajarian.jpg"
 											alt="Awesome Image"
 										/>
 									</div>
@@ -110,7 +110,42 @@
 </template>
 
 <script>
-export default {}
+import Swiper from 'swiper'
+export default {
+	data: () => ({ testiOneThumb: null, testiOne: null }),
+	mounted() {
+		this.testiOneThumb = new Swiper('.testimonials-one__thumb-carousel', {
+			slidesPerView: 1,
+			spaceBetween: 0,
+			freeMode: true,
+			effect: 'fade',
+			speed: 1400,
+			watchSlidesVisibility: true,
+			watchSlidesProgress: true,
+			loop: true,
+			autoplay: {
+				delay: 5000
+			}
+		})
+
+		this.testiOne = new Swiper('.testimonials-one__carousel', {
+			observer: true,
+			observeParents: true,
+			speed: 1400,
+			mousewheel: false,
+			autoplay: {
+				delay: 5000
+			},
+			pagination: {
+				el: '.swiper-pagination',
+				clickable: true
+			},
+			thumbs: {
+				swiper: this.testiOneThumb
+			}
+		})
+	}
+}
 </script>
 
 <style></style>

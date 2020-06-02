@@ -1,15 +1,6 @@
 <template>
 	<section class="team-one">
-		<img
-			src="~assets/images/shapes/team-1-bg-1-1.png"
-			class="team-one__bg-shape-1"
-			alt=""
-		/>
-		<img
-			src="~assets/images/shapes/team-1-bg-1-2.png"
-			class="team-one__bg-shape-2"
-			alt=""
-		/>
+		<team-shape />
 		<div class="container">
 			<div class="block-title text-center">
 				<p>Expert People</p>
@@ -72,7 +63,10 @@
 </template>
 
 <script>
-export default {}
+import TeamShape from '~/components/pages/index/Team/TeamShape.vue'
+export default {
+	components: { TeamShape }
+}
 </script>
 
 <style></style>

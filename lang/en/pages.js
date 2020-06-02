@@ -47,6 +47,7 @@ export default {
 				'Duis aute irure dolor in reprehenderit in voluptate.',
 				'Velit esse cillum dolore eu fugiat nulla pariatur.'
 			]
-		}
+		},
+		team: {}
 	}
 }

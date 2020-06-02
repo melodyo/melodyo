@@ -7,7 +7,7 @@
 				<h3 v-text="$t('pages.index.team.title')" />
 			</div>
 
-			<div class="row">
+			<div class="row justify-content-center">
 				<div
 					v-for="(member, index) in $t('pages.index.team.members')"
 					:key="index"
@@ -19,7 +19,7 @@
 							<h3 v-text="member.name" />
 							<p v-text="member.bio" />
 							<div class="team-one__image">
-								<img :src="image(member.image)" alt="" />
+								<img :src="image(member.image)" :alt="member.name" />
 							</div>
 							<div class="team-one__social">
 								<a href="#"><i class="fab fa-facebook-square"></i></a>

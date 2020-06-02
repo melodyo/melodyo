@@ -12,30 +12,15 @@
 
 						<div class="testimonials-one__thumb-carousel">
 							<div class="swiper-wrapper">
-								<div class="swiper-slide">
+								<div
+									v-for="(testimonial, index) in $t(
+										'pages.index.testimonials.details'
+									)"
+									:key="index"
+									class="swiper-slide"
+								>
 									<div class="testimonials-one__image">
-										<img
-											src="~/assets/images/testimonials/mohammad-motamedi.jpg"
-											alt="Awesome Image"
-										/>
-									</div>
-								</div>
-
-								<div class="swiper-slide">
-									<div class="testimonials-one__image">
-										<img
-											src="~/assets/images/testimonials/arya-aziminejad.jpg"
-											alt="Awesome Image"
-										/>
-									</div>
-								</div>
-
-								<div class="swiper-slide">
-									<div class="testimonials-one__image">
-										<img
-											src="~/assets/images/testimonials/mohammad-reza-shajarian.jpg"
-											alt="Awesome Image"
-										/>
+										<img :src="image(testimonial.image)" alt="Awesome Image" />
 									</div>
 								</div>
 							</div>
@@ -55,7 +40,13 @@
 
 						<div class="testimonials-one__carousel">
 							<div class="swiper-wrapper">
-								<div class="swiper-slide">
+								<div
+									v-for="(testimonial, index) in $t(
+										'pages.index.testimonials.details'
+									)"
+									:key="index"
+									class="swiper-slide"
+								>
 									<div class="testimonials-one__single">
 										<p class="testimonials-one__text">
 											This is due to their excellent service, competitive
@@ -65,41 +56,16 @@
 											nulla pariatur.
 										</p>
 
-										<h3 class="testimonials-one__title">Joe Kolmer</h3>
-									</div>
-								</div>
-
-								<div class="swiper-slide">
-									<div class="testimonials-one__single">
-										<p class="testimonials-one__text">
-											This is due to their excellent service, competitive
-											pricing and customer support. It’s throughly refresing to
-											get such a personal touch. Duis aute irure dolor in repre
-											henderit in voluptate velit esse cillum dolore eu fugiat
-											nulla pariatur.
-										</p>
-
-										<h3 class="testimonials-one__title">Darrin Martos</h3>
-									</div>
-								</div>
-
-								<div class="swiper-slide">
-									<div class="testimonials-one__single">
-										<p class="testimonials-one__text">
-											This is due to their excellent service, competitive
-											pricing and customer support. It’s throughly refresing to
-											get such a personal touch. Duis aute irure dolor in repre
-											henderit in voluptate velit esse cillum dolore eu fugiat
-											nulla pariatur.
-										</p>
-
-										<h3 class="testimonials-one__title">Tammy Daniely</h3>
+										<h3
+											class="testimonials-one__title"
+											v-text="testimonial.name"
+										/>
 									</div>
 								</div>
 							</div>
 
 							<div class="testimonials-one__pagination-wrap">
-								<div class="swiper-pagination"></div>
+								<div class="swiper-pagination" />
 							</div>
 						</div>
 					</div>
@@ -144,6 +110,11 @@ export default {
 				swiper: this.testiOneThumb
 			}
 		})
+	},
+	methods: {
+		image(name) {
+			return require(`~/assets/images/testimonials/${name}.jpg`)
+		}
 	}
 }
 </script>

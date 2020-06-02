@@ -77,6 +77,27 @@ export default {
 					]
 				}
 			]
+		},
+		testimonials: {
+			title: '',
+			subtitle: '',
+			details: [
+				{
+					image: 'mohammad-motamedi',
+					name: 'Mohammad Motamedi',
+					description: ''
+				},
+				{
+					image: 'arya-aziminejad',
+					name: 'Arya Aziminejad',
+					description: ''
+				},
+				{
+					image: 'mohammad-reza-shajarian',
+					name: 'Mohammad Reza Shajarian',
+					description: ''
+				}
+			]
 		}
 	}
 }

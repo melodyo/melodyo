@@ -5,22 +5,7 @@
 				<div class="col-xl-6">
 					<div class="testimonials-one__thumb-carousel-wrap">
 						<testimonials-qoute />
-
-						<div class="testimonials-one__thumb-carousel">
-							<div class="swiper-wrapper">
-								<div
-									v-for="(testimonial, index) in $t(
-										'pages.index.testimonials.details'
-									)"
-									:key="index"
-									class="swiper-slide"
-								>
-									<div class="testimonials-one__image">
-										<img :src="image(testimonial.image)" alt="Awesome Image" />
-									</div>
-								</div>
-							</div>
-						</div>
+						<testimonials-images />
 					</div>
 				</div>
 
@@ -74,8 +59,9 @@
 <script>
 import Swiper from 'swiper'
 import TestimonialsQoute from '~/components/pages/index/Testimonials/TestimonialsQoute.vue'
+import TestimonialsImages from '~/components/pages/index/Testimonials/TestimonialsImages.vue'
 export default {
-	components: { TestimonialsQoute },
+	components: { TestimonialsQoute, TestimonialsImages },
 	data: () => ({ testiOneThumb: null, testiOne: null }),
 	mounted() {
 		this.testiOneThumb = new Swiper('.testimonials-one__thumb-carousel', {
@@ -108,11 +94,6 @@ export default {
 				swiper: this.testiOneThumb
 			}
 		})
-	},
-	methods: {
-		image(name) {
-			return require(`~/assets/images/testimonials/${name}.jpg`)
-		}
 	}
 }
 </script>

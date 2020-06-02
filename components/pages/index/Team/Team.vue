@@ -3,11 +3,8 @@
 		<team-shape />
 		<div class="container">
 			<div class="block-title text-center">
-				<p>Expert People</p>
-				<h3>
-					Meet Our Professional <br />
-					Team Members
-				</h3>
+				<p v-text="$t('pages.index.team.subtitle')" />
+				<h3 v-text="$t('pages.index.team.title')" />
 			</div>
 
 			<div class="row">
@@ -15,7 +12,6 @@
 				<div class="col-lg-3 col-md-6 col-sm-12">
 					<div class="team-one__single">
 						<div class="team-one__circle"></div>
-
 						<div class="team-one__inner">
 							<h3>Hamid Nasr</h3>
 							<p>Full Stack Developer</p>

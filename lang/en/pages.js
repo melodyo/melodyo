@@ -48,6 +48,9 @@ export default {
 				'Velit esse cillum dolore eu fugiat nulla pariatur.'
 			]
 		},
-		team: {}
+		team: {
+			title: 'Team Members',
+			subtitle: 'Expert People'
+		}
 	}
 }

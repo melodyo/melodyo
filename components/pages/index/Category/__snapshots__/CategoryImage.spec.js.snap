@@ -1,0 +1,3 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CategoryImage.vue should render page 1`] = `"<div data-wow-duration=\\"1500ms\\" class=\\"cta-one__moc wow fadeInLeft\\"><img src=\\"~assets/images/resources/cta-1-moc-1.png\\" alt=\\"\\" class=\\"cta-one__moc-img\\"></div>"`;

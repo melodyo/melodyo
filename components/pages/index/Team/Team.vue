@@ -22,9 +22,13 @@
 								<img :src="image(member.image)" :alt="member.name" />
 							</div>
 							<div class="team-one__social">
-								<a href="#"><i class="fab fa-facebook-square"></i></a>
-								<a href="#"><i class="fab fa-twitter"></i></a>
-								<a href="#"><i class="fab fa-instagram"></i></a>
+								<a
+									v-for="social in member.socials"
+									:key="social"
+									:href="social.link"
+								>
+									<i :class="social.icon" />
+								</a>
 							</div>
 						</div>
 					</div>

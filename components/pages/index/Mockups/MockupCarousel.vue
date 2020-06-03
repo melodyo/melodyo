@@ -1,16 +1,18 @@
 <template>
-	<div class="swiper-container">
-		<div class="swiper-wrapper">
-			<div
-				v-for="(item, index) in $t('pages.index.mockup.images')"
-				:key="index"
-				class="swiper-slide"
-			>
-				<img :src="image(item)" alt="Awesome Image" />
+	<div class="app-shot-one__carousel">
+		<div class="swiper-container">
+			<div class="swiper-wrapper">
+				<div
+					v-for="(item, index) in $t('pages.index.mockup.images')"
+					:key="index"
+					class="swiper-slide"
+				>
+					<img :src="image(item)" alt="Awesome Image" />
+				</div>
 			</div>
-		</div>
-		<div class="app-shot-one__pagination-wrap">
-			<div class="swiper-pagination" />
+			<div class="app-shot-one__pagination-wrap">
+				<div class="swiper-pagination" />
+			</div>
 		</div>
 	</div>
 </template>
@@ -59,4 +61,13 @@ export default {
 }
 </script>
 
-<style></style>
+<style lang="scss" scoped>
+.swiper-slide img {
+	width: 100%;
+}
+.app-shot-one__carousel {
+	&:before {
+		background-image: url(~assets/images/app-shots/app-screen-moc6.png);
+	}
+}
+</style>

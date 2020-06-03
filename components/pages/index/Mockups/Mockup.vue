@@ -18,18 +18,6 @@ export default {
 }
 </script>
 
-<style lang="scss" scoped>
-.swiper-slide img {
-	width: 100%;
-}
-.app-shot-one {
-	.app-shot-one__carousel {
-		&:before {
-			background-image: url(~assets/images/app-shots/app-screen-moc6.png);
-		}
-	}
-}
-</style>
 <style lang="scss">
 $background_color_7: #252c4b;
 .swiper-pagination {

@@ -21,5 +21,3 @@ export default {
 	components: { FaqAccrodion }
 }
 </script>
-
-<style></style>

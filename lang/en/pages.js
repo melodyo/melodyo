@@ -98,6 +98,10 @@ export default {
 					description: ''
 				}
 			]
+		},
+		mockup: {
+			title: 'Checkout Our Application <br />Interface Look',
+			subtitle: 'Application Screenshots'
 		}
 	}
 }

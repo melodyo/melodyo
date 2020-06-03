@@ -2,11 +2,8 @@
 	<section class="app-shot-one">
 		<div class="container-fluid">
 			<div class="block-title text-center">
-				<p>Application Screenshots</p>
-				<h3>
-					Checkout Our Application <br />
-					Interface Look
-				</h3>
+				<p v-text="$t('pages.index.mockup.subtitle')" />
+				<h3 v-html="$t('pages.index.mockup.title')" />
 			</div>
 
 			<div
@@ -23,104 +20,6 @@
 				<div class="item">
 					<img
 						src="assets/images/app-shots/app-shot-n-1-1.png"
-						alt="Awesome Image"
-					/>
-				</div>
-
-				<div class="item">
-					<img
-						src="assets/images/app-shots/app-shot-n-1-2.png"
-						alt="Awesome Image"
-					/>
-				</div>
-
-				<div class="item">
-					<img
-						src="assets/images/app-shots/app-shot-n-1-3.png"
-						alt="Awesome Image"
-					/>
-				</div>
-
-				<div class="item">
-					<img
-						src="assets/images/app-shots/app-shot-n-1-4.png"
-						alt="Awesome Image"
-					/>
-				</div>
-
-				<div class="item">
-					<img
-						src="assets/images/app-shots/app-shot-n-1-5.png"
-						alt="Awesome Image"
-					/>
-				</div>
-
-				<div class="item">
-					<img
-						src="assets/images/app-shots/app-shot-n-1-1.png"
-						alt="Awesome Image"
-					/>
-				</div>
-
-				<div class="item">
-					<img
-						src="assets/images/app-shots/app-shot-n-1-2.png"
-						alt="Awesome Image"
-					/>
-				</div>
-
-				<div class="item">
-					<img
-						src="assets/images/app-shots/app-shot-n-1-3.png"
-						alt="Awesome Image"
-					/>
-				</div>
-
-				<div class="item">
-					<img
-						src="assets/images/app-shots/app-shot-n-1-4.png"
-						alt="Awesome Image"
-					/>
-				</div>
-
-				<div class="item">
-					<img
-						src="assets/images/app-shots/app-shot-n-1-5.png"
-						alt="Awesome Image"
-					/>
-				</div>
-
-				<div class="item">
-					<img
-						src="assets/images/app-shots/app-shot-n-1-1.png"
-						alt="Awesome Image"
-					/>
-				</div>
-
-				<div class="item">
-					<img
-						src="assets/images/app-shots/app-shot-n-1-2.png"
-						alt="Awesome Image"
-					/>
-				</div>
-
-				<div class="item">
-					<img
-						src="assets/images/app-shots/app-shot-n-1-3.png"
-						alt="Awesome Image"
-					/>
-				</div>
-
-				<div class="item">
-					<img
-						src="assets/images/app-shots/app-shot-n-1-4.png"
-						alt="Awesome Image"
-					/>
-				</div>
-
-				<div class="item">
-					<img
-						src="assets/images/app-shots/app-shot-n-1-5.png"
 						alt="Awesome Image"
 					/>
 				</div>

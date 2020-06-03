@@ -77,6 +77,27 @@ export default {
 					]
 				}
 			]
+		},
+		testimonials: {
+			title: '	What Our Customers Are <br /> Talking About',
+			subtitle: 'Our Testimonials',
+			details: [
+				{
+					image: 'mohammad-motamedi',
+					name: 'Mohammad Motamedi',
+					description: ''
+				},
+				{
+					image: 'arya-aziminejad',
+					name: 'Arya Aziminejad',
+					description: ''
+				},
+				{
+					image: 'mohammad-reza-shajarian',
+					name: 'Mohammad Reza Shajarian',
+					description: ''
+				}
+			]
 		}
 	}
 }

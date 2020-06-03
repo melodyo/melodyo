@@ -1,15 +1,6 @@
 <template>
 	<section class="cta-three">
-		<img
-			src="~/assets/images/shapes/cta-three-bg-1-1.png"
-			class="cta-three__bg-1"
-			alt=""
-		/>
-		<img
-			src="~/assets/images/shapes/cta-three-bg-1-2.png"
-			class="cta-three__bg-2"
-			alt=""
-		/>
+		<download-background />
 		<div class="container text-center">
 			<h3>
 				Download our App Today & <br />
@@ -32,7 +23,10 @@
 </template>
 
 <script>
-export default {}
+import DownloadBackground from '~/components/pages/index/Downloads/DownloadBackground.vue'
+export default {
+	components: { DownloadBackground }
+}
 </script>
 
 <style></style>

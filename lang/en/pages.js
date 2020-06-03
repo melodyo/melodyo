@@ -138,6 +138,14 @@ export default {
 						'There are many variations of passages of available but majority have alteration in some by inject humour or random words. Lorem ipsum dolor sit amet.'
 				}
 			]
+		},
+		download: {
+			title: 'Download our App Today & <br /> Experience Endless Possibilities',
+			subtitle: 'and get started with a free 1 month trial for your business'
+		},
+		email: {
+			input: 'Enter your email address',
+			register: 'Register Now'
 		}
 	}
 }

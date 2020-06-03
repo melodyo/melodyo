@@ -2,18 +2,16 @@
 	<section class="cta-three">
 		<download-background />
 		<div class="container text-center">
-			<h3>
-				Download our App Today & <br />
-				Experience Endless Possibilities
-			</h3>
-			<p>and get started with a free 1 month trial for your business</p>
+			<h3 v-html="$t('pages.index.download.title')" />
+			<p v-text="$t('pages.index.download.subtitle')" />
 			<div class="cta-three__btn-wrap">
 				<a href="#" class="cta-three__btn">
-					<i class="fa fa-play"></i>
+					<i class="fa fa-play" />
 					<span>Get in</span>
-					<b>Google Play</b> </a
-				><a href="#" class="cta-three__btn">
-					<i class="fab fa-apple"></i>
+					<b>Google Play</b>
+				</a>
+				<a href="#" class="cta-three__btn">
+					<i class="fab fa-apple" />
 					<span>Get in</span>
 					<b>Apple Store</b>
 				</a>

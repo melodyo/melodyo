@@ -101,7 +101,16 @@ export default {
 		},
 		mockup: {
 			title: 'Checkout Our Application <br />Interface Look',
-			subtitle: 'Application Screenshots'
+			subtitle: 'Application Screenshots',
+			images: [
+				'home',
+				'most-view',
+				'detail-comment',
+				'playlist',
+				'play-music',
+				'recommend',
+				'user-guest'
+			]
 		}
 	}
 }

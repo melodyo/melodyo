@@ -6,59 +6,20 @@
 				<h3 v-html="$t('pages.index.mockup.title')" />
 			</div>
 
-			<div
-				class="app-shot-one__carousel owl-theme owl-carousel thm__owl-carousel"
-				:data-options="options"
-			>
-				<div class="item">
-					<img src="~/assets/images/app-shots/home.png" alt="Awesome Image" />
-				</div>
-			</div>
-
 			<div class="swiper-container">
 				<div class="swiper-wrapper">
-					<div class="swiper-slide">
+					<div
+						v-for="(image, index) in $t('pages.index.mockup.images')"
+						:key="index"
+						class="swiper-slide"
+					>
 						<img src="~/assets/images/app-shots/home.png" alt="Awesome Image" />
-					</div>
-					<div class="swiper-slide">
-						<img
-							src="~/assets/images/app-shots/most-view.png"
-							alt="Awesome Image"
-						/>
-					</div>
-					<div class="swiper-slide">
-						<img
-							src="~/assets/images/app-shots/detail-comment.png"
-							alt="Awesome Image"
-						/>
-					</div>
-					<div class="swiper-slide">
-						<img
-							src="~/assets/images/app-shots/playlist.png"
-							alt="Awesome Image"
-						/>
-					</div>
-					<div class="swiper-slide">
-						<img
-							src="~/assets/images/app-shots/play-music.png"
-							alt="Awesome Image"
-						/>
-					</div>
-					<div class="swiper-slide">
-						<img
-							src="~/assets/images/app-shots/recommend.png"
-							alt="Awesome Image"
-						/>
-					</div>
-					<div class="swiper-slide">
-						<img
-							src="~/assets/images/app-shots/user-guest.png"
-							alt="Awesome Image"
-						/>
 					</div>
 				</div>
 				<!-- Add Pagination -->
-				<div class="swiper-pagination"></div>
+				<div class="app-shot-one__pagination-wrap">
+					<div class="swiper-pagination" />
+				</div>
 			</div>
 		</div>
 	</section>
@@ -67,36 +28,17 @@
 <script>
 import Swiper from 'swiper'
 export default {
-	data: () => ({
-		options: {
-			loop: true,
-			margin: 30,
-			nav: false,
-			dots: true,
-			autoWidth: false,
-			autoplay: true,
-			smartSpeed: 700,
-			autoplayTimeout: 5000,
-			autoplayHoverPause: true,
-			slideBy: 5,
-			responsive: {
-				'0': { items: 1 },
-				'480': { items: 2 },
-				'600': { items: 3 },
-				'991': { items: 4 },
-				'1000': { items: 5 },
-				'1200': { items: 5 }
-			}
-		}
-	}),
+	data: () => ({}),
 	mounted() {
 		this.swiper = new Swiper('.swiper-container', {
-			slidesPerView: 4,
+			observer: true,
+			observeParents: true,
 			spaceBetween: 30,
-			loop: true,
+			speed: 800,
+			grabCursor: true,
 			loopFillGroupWithBlank: true,
 			autoplay: {
-				delay: 5000
+				delay: 3000
 			},
 			pagination: {
 				el: '.swiper-pagination',
@@ -113,6 +55,7 @@ export default {
 					slidesPerView: 4
 				},
 				1200: {
+					spaceBetween: 50,
 					slidesPerView: 5
 				}
 			}
@@ -131,5 +74,89 @@ export default {
 			background-image: url(~assets/images/app-shots/app-screen-moc6.png);
 		}
 	}
+}
+</style>
+<style lang="scss">
+$background_color_7: #252c4b;
+.swiper-pagination {
+	position: relative;
+	left: auto;
+	bottom: auto;
+	text-align: left;
+	display: flex;
+	padding: 1rem 0;
+	justify-content: center;
+}
+.swiper-container-horizontal {
+	> .swiper-pagination-bullets {
+		.swiper-pagination-bullet {
+			margin: 0;
+		}
+	}
+}
+.swiper-pagination-bullet {
+	outline: none;
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background-color: $background_color_7;
+	opacity: 0.2;
+	margin: 0 0.3rem;
+	-webkit-transition: all 0.4s ease;
+	transition: all 0.4s ease;
+	position: relative;
+	&::before {
+		content: '';
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		-webkit-transform: scale(0);
+		transform: scale(0);
+		background-image: -webkit-gradient(
+			linear,
+			left top,
+			right top,
+			from(var(--thm-primary)),
+			to(var(--thm-base))
+		);
+		background-image: linear-gradient(
+			90deg,
+			var(--thm-primary) 0%,
+			var(--thm-base) 100%
+		);
+		-webkit-transform-origin: center;
+		transform-origin: center;
+		background-size: 100% 100%;
+		-webkit-transition: -webkit-transform 500ms ease;
+		transition: -webkit-transform 500ms ease;
+		transition: transform 500ms ease;
+		transition: transform 500ms ease, -webkit-transform 500ms ease;
+		z-index: 10;
+		display: block;
+		border-radius: 50%;
+	}
+	&:hover {
+		-webkit-transform: scale(1.5);
+		transform: scale(1.5);
+		opacity: 1;
+		&::before {
+			-webkit-transform: scale(1);
+			transform: scale(1);
+		}
+	}
+}
+.swiper-pagination-bullet-active {
+	-webkit-transform: scale(1.5);
+	transform: scale(1.5);
+	opacity: 1;
+	&::before {
+		-webkit-transform: scale(1);
+		transform: scale(1);
+	}
+}
+.app-shot-one__pagination-wrap {
+	width: 100%;
+	position: relative;
 }
 </style>

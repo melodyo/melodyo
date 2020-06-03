@@ -98,6 +98,19 @@ export default {
 					description: ''
 				}
 			]
+		},
+		mockup: {
+			title: 'Checkout Our Application <br />Interface Look',
+			subtitle: 'Application Screenshots',
+			images: [
+				'home',
+				'most-view',
+				'detail-comment',
+				'playlist',
+				'play-music',
+				'recommend',
+				'user-guest'
+			]
 		}
 	}
 }

@@ -7,7 +7,6 @@
 		<team />
 		<testimonials />
 		<mockup />
-		<videos />
 		<faq />
 		<download />
 		<email />
@@ -18,7 +17,6 @@
 import Faq from '~/components/pages/index/Faqs/Faq.vue'
 import Team from '~/components/pages/index/Team/Team.vue'
 import Email from '~/components/pages/index/Emails/Email.vue'
-import Videos from '~/components/pages/index/Video/Video.vue'
 import Mockup from '~/components/pages/index/Mockups/Mockup.vue'
 import Banner from '~/components/pages/index/Banners/Banner.vue'
 import FunFact from '~/components/pages/index/FunFact/FunFact.vue'
@@ -33,7 +31,6 @@ export default {
 		Team,
 		Email,
 		Mockup,
-		Videos,
 		Banner,
 		FunFact,
 		Service,

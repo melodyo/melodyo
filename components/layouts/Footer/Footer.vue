@@ -3,18 +3,7 @@
 		<div class="site-footer__upper">
 			<div class="container">
 				<div class="row">
-					<div class="col-lg-4">
-						<div class="footer-widget footer-widget__about">
-							<a href="index.html">
-								<img src="assets/images/logo-1-1.png" width="129" alt="" />
-							</a>
-							<p>
-								Lorem Ipsum is simply dummy text the <br />
-								printing and setting industry. Lorm Ipsum <br />
-								has been the text ever.
-							</p>
-						</div>
-					</div>
+					<footer-brand />
 
 					<div class="col-lg-5">
 						<div class="footer-widget__links-wrap">
@@ -50,11 +39,7 @@
 						</div>
 					</div>
 
-					<div
-						class="col-lg-3 d-flex align-items-center justify-content-xl-end justify-content-lg-end justify-content-md-center justify-content-sm-center"
-					>
-						<footer-social />
-					</div>
+					<footer-social />
 				</div>
 			</div>
 		</div>
@@ -64,10 +49,11 @@
 </template>
 
 <script>
+import FooterBrand from '~/components/layouts/Footer/FooterBrand.vue'
 import FooterSocial from '~/components/layouts/Footer/FooterSocial.vue'
 import FooterCopyright from '~/components/layouts/Footer/FooterCopyright.vue'
 export default {
-	components: { FooterSocial, FooterCopyright }
+	components: { FooterBrand, FooterSocial, FooterCopyright }
 }
 </script>
 

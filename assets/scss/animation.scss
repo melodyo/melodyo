@@ -1,0 +1,21 @@
+.slide-enter-active {
+	transition: all 0.3s ease;
+	// transition-duration: 0.3s;
+	// transition-timing-function: ease-in;
+}
+
+.slide-leave-active {
+	transition: all 0.3s ease;
+}
+
+.slide-enter-to,
+.slide-leave {
+	max-height: 100px;
+	overflow: hidden;
+}
+
+.slide-enter,
+.slide-leave-to {
+	overflow: hidden;
+	max-height: 0;
+}

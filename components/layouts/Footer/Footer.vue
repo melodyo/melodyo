@@ -55,10 +55,13 @@
 					>
 						<div class="footer-widget">
 							<div class="footer-widget__social">
-								<a href="#"><i class="fab fa-facebook-square"></i></a>
-								<a href="#"><i class="fab fa-twitter"></i></a>
-								<a href="#"><i class="fab fa-instagram"></i></a>
-								<a href="#"><i class="fab fa-pinterest-p"></i></a>
+								<a
+									v-for="(social, index) in $t('layouts.socials')"
+									:key="index"
+									:href="social.link"
+								>
+									<i :class="social.icon" />
+								</a>
 							</div>
 						</div>
 					</div>
@@ -68,7 +71,7 @@
 
 		<div class="site-footer__bottom">
 			<div class="container text-center">
-				<p>© copyright 2020 by Layerdrops.com</p>
+				<p>© copyright 2020 by Melodyo.org</p>
 			</div>
 		</div>
 	</footer>

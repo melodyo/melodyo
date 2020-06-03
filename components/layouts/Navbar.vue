@@ -3,7 +3,7 @@
 		<div class="container-fluid">
 			<div class="site-header-one__logo">
 				<a href="index.html">
-					<img src="assets/images/logo-1-1.png" width="129" alt="" />
+					<img src="~/assets/images/logo.png" width="56" alt="" />
 				</a>
 				<span class="side-menu__toggler"><i class="fa fa-bars"></i></span
 				><!-- /.side-menu__toggler -->

@@ -4,11 +4,8 @@
 			<a href="index.html">
 				<img src="~/assets/images/logo.png" width="80" alt="" />
 			</a>
-			<p>
-				Lorem Ipsum is simply dummy text the <br />
-				printing and setting industry. Lorm Ipsum <br />
-				has been the text ever.
-			</p>
+			<strong class="h1">Melodyo</strong>
+			<p class="pr-4" v-text="$t('layouts.copyright')" />
 		</div>
 	</div>
 </template>

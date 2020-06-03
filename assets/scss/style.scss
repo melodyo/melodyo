@@ -3506,15 +3506,12 @@ a {
 					width: 7px;
 					height: 7px;
 					background-color: $background_color_7;
-					-webkit-transform: scale(1);
 					transform: scale(1);
 					opacity: 0.2;
 					margin: 0 5px;
 					position: relative;
-					-webkit-transition: opacity .4s ease, background .4s ease, -webkit-transform .4s ease;
 					transition: opacity .4s ease, background .4s ease, -webkit-transform .4s ease;
 					transition: transform .4s ease, opacity .4s ease, background .4s ease;
-					transition: transform .4s ease, opacity .4s ease, background .4s ease, -webkit-transform .4s ease;
 					&::before {
 						content: '';
 						width: 100%;
@@ -3528,13 +3525,10 @@ a {
 						border-radius: 50%;
 						z-index: 10;
 						opacity: 0;
-						-webkit-transform: scale(1.0);
 						transform: scale(1.0);
-						-webkit-transition: opacity 500ms ease, -webkit-transform 500ms ease;
 						transition: opacity 500ms ease, -webkit-transform 500ms ease;
 						transition: transform 500ms ease, opacity 500ms ease;
 						transition: transform 500ms ease, opacity 500ms ease, -webkit-transform 500ms ease;
-						background-image: -webkit-gradient(linear, left top, right top, from(var(--thm-primary)), to(var(--thm-base)));
 						background-image: linear-gradient(90deg, var(--thm-primary) 0%, var(--thm-base) 100%);
 					}
 				}
@@ -3542,7 +3536,6 @@ a {
 					span {
 						&::before {
 							opacity: 1;
-							-webkit-transform: scale(2);
 							transform: scale(2);
 						}
 						opacity: 1;
@@ -3553,7 +3546,6 @@ a {
 				span {
 					&::before {
 						opacity: 1;
-						-webkit-transform: scale(2);
 						transform: scale(2);
 					}
 					opacity: 1;

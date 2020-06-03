@@ -16,7 +16,7 @@
 
 <script>
 import NavbarLayout from '~/components/layouts/Navbar.vue'
-import FooterLayout from '~/components/layouts/Footer.vue'
+import FooterLayout from '~/components/layouts/Footer/Footer.vue'
 import PreLoader from '~/components/layouts/PreLoader.vue'
 
 export default {

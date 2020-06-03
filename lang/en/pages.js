@@ -2,8 +2,7 @@ export default {
 	index: {
 		banner: {
 			title: 'Play Music <br /> Every Day with <br /> Melodyo',
-			subtitle:
-				'Nulla facilisi. Proin felis neque, suscipit egestas erat a <br /> tincidunt finibus magna consectetur lacus.',
+			subtitle: 'Unlimited access to a large number of non-verbal music',
 			discover: 'Discover More'
 		},
 		services: {

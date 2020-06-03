@@ -142,6 +142,10 @@ export default {
 		download: {
 			title: 'Download our App Today & <br /> Experience Endless Possibilities',
 			subtitle: 'and get started with a free 1 month trial for your business'
+		},
+		email: {
+			input: 'Enter your email address',
+			register: 'Register Now'
 		}
 	}
 }

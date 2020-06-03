@@ -59,18 +59,15 @@
 			</div>
 		</div>
 
-		<div class="site-footer__bottom">
-			<div class="container text-center">
-				<p>© copyright 2020 by Melodyo.org</p>
-			</div>
-		</div>
+		<footer-copyright />
 	</footer>
 </template>
 
 <script>
 import FooterSocial from '~/components/layouts/Footer/FooterSocial.vue'
+import FooterCopyright from '~/components/layouts/Footer/FooterCopyright.vue'
 export default {
-	components: { FooterSocial }
+	components: { FooterSocial, FooterCopyright }
 }
 </script>
 

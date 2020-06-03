@@ -111,6 +111,33 @@ export default {
 				'recommend',
 				'user-guest'
 			]
+		},
+		faq: {
+			title: 'Want to Ask Something <br /> From Appton?',
+			subtitle: 'Frequently Asked Questions',
+			questions: [
+				{
+					question:
+						'Pre and post launch mobile app marketing pitfalls to avoid',
+					answer:
+						'There are many variations of passages of available but majority have alteration in some by inject humour or random words. Lorem ipsum dolor sit amet.'
+				},
+				{
+					question: 'Boostup your application traffic is just a step away',
+					answer:
+						'There are many variations of passages of available but majority have alteration in some by inject humour or random words. Lorem ipsum dolor sit amet.'
+				},
+				{
+					question: 'How to update application new features',
+					answer:
+						'There are many variations of passages of available but majority have alteration in some by inject humour or random words. Lorem ipsum dolor sit amet.'
+				},
+				{
+					question: 'How to connect with the support to improve app experience',
+					answer:
+						'There are many variations of passages of available but majority have alteration in some by inject humour or random words. Lorem ipsum dolor sit amet.'
+				}
+			]
 		}
 	}
 }

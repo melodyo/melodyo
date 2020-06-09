@@ -3,28 +3,16 @@
 		<div class="container">
 			<div class="row">
 				<div class="col-lg-3 col-md-6">
-					<div class="funfact-one__single">
-						<h3 class="counter">4789</h3>
-						<p>Downloads</p>
-					</div>
+					<fun-fact-item title="Downloads" :count="4789" />
 				</div>
 				<div class="col-lg-3 col-md-6">
-					<div class="funfact-one__single">
-						<h3 class="counter">6400</h3>
-						<p>Likes</p>
-					</div>
+					<fun-fact-item title="Likes" :count="6400" />
 				</div>
 				<div class="col-lg-3 col-md-6">
-					<div class="funfact-one__single">
-						<h3 class="counter">900</h3>
-						<p>5 Star Rating</p>
-					</div>
+					<fun-fact-item title="5 Star Rating" :count="900" />
 				</div>
 				<div class="col-lg-3 col-md-6">
-					<div class="funfact-one__single">
-						<h3 class="counter">266</h3>
-						<p>Awards</p>
-					</div>
+					<fun-fact-item title="Awards" :count="266" />
 				</div>
 			</div>
 		</div>
@@ -32,7 +20,8 @@
 </template>
 
 <script>
-export default {}
+import FunFactItem from '~/components/pages/index/FunFact/FunFactItem.vue'
+export default {
+	components: { FunFactItem }
+}
 </script>
-
-<style></style>

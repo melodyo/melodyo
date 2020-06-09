@@ -7,10 +7,10 @@ export default {
 		},
 		services: {
 			title: 'Feature List',
-			subtitle: 'Appton Providing You <br /> Best Features',
+			subtitle: 'Melodyo Providing You <br /> Best Features',
 			items: [
 				{
-					title: 'Easy to Edit',
+					title: 'Lots of variety of songs',
 					animation: 'fadeInLeft',
 					description: 'Lorem ipsum is are many variations of pass majy.',
 					icon: 'apton-icon-computer-graphic'
@@ -28,7 +28,7 @@ export default {
 					icon: 'apton-icon-development1'
 				},
 				{
-					title: 'Free Trial',
+					title: 'Free app',
 					animation: 'fadeInRight',
 					description: 'Lorem ipsum is are many variations of pass majy.',
 					icon: 'apton-icon-responsive'

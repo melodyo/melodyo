@@ -3,7 +3,7 @@
 		<div class="container">
 			<div class="block-title text-center">
 				<p v-text="$t('pages.index.services.title')" />
-				<h3 v-html="$t('pages.index.services.title')" />
+				<h3 v-html="$t('pages.index.services.subtitle')" />
 			</div>
 			<div class="row">
 				<service-item
@@ -22,5 +22,3 @@ export default {
 	components: { ServiceItem }
 }
 </script>
-
-<style></style>

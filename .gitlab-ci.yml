@@ -5,7 +5,7 @@ before_script:
   - echo "Build .env file"
   - echo '#START' > .env && sed -e 's/#.*$//' -e '/^$/d' .env.example | while read p; do echo $(cut -d'=' -f1 <<<"$p")=\'$( printenv $(cut -d'=' -f1 <<< "$p") )\' >> .env; done
 
-after_script: 
+after_script:
   - yes | docker system prune
 
 deploy:
@@ -13,9 +13,9 @@ deploy:
   script:
     - docker build -t melodyo/web-vue -f Dockerfile .
     - docker stop web-vue || true
-    - docker run -it -d -p 3000:80 --rm --name web-vue melodyo/web-vue
+    - docker run -it -d --rm --name web-vue melodyo/web-vue
   environment: development
   only:
     - develop
   tags:
-    - melodyo_vue
+    - melodyo

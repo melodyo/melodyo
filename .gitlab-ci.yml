@@ -11,9 +11,9 @@ after_script:
 deploy:
   stage: deploy
   script:
-    - docker build -t melodyo/web-vue -f Dockerfile .
-    - docker stop web-vue || true
-    - docker run -it -d --rm --name web-vue melodyo/web-vue
+    - docker build -t melodyo/melodyo -f Dockerfile .
+    - docker stop melodyo || true
+    - docker run -it -d --rm --name melodyo melodyo/melodyo
   environment: development
   only:
     - develop

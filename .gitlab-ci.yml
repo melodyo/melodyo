@@ -11,10 +11,7 @@ after_script:
 deploy:
   stage: deploy
   script:
-    - docker build -t melodyo/melodyo -f Dockerfile .
-    - docker stop melodyo || true
-    - docker run -it -d --rm --name melodyo melodyo/melodyo
-  environment: development
+    - docker-compose up --build -d
   only:
     - develop
   tags:

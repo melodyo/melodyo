@@ -8,15 +8,17 @@ import modules from './configs/modules'
 import buildModules from './configs/buildModules'
 
 export default {
-	mode: 'spa',
+	mode: 'universal',
+	target: 'static',
 
 	css,
 	i18n,
 	head,
-	loading: { color: '#fff' },
 	axios,
 	build,
 	modules,
 	plugins,
-	buildModules
+	buildModules,
+
+	loading: { color: '#fff' }
 }

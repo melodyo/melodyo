@@ -9,7 +9,6 @@ import buildModules from './configs/buildModules'
 
 export default {
 	mode: 'universal',
-	target: 'static',
 
 	css,
 	i18n,

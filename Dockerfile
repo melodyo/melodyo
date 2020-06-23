@@ -1,12 +1,23 @@
-FROM node:13 as build-stage
+# Dockerfile
+FROM node:13-alpine
 
-WORKDIR /app
+# create destination directory
+RUN mkdir -p /codes/nuxt-app
+WORKDIR /codes
+
+# update and install dependency
+RUN apk update && apk upgrade
+RUN apk add git
+
+# install packages
 COPY package*.json ./
 RUN yarn install
+
+# copy project to directory
 COPY ./ .
 RUN yarn build
 
-FROM nginx:1.19 as production-stage
-RUN mkdir /app
-COPY --from=build-stage /app/dist /app
-COPY nginx/nginx.conf /etc/nginx/nginx.conf
+EXPOSE 80
+ENV NUXT_PORT=80
+
+CMD [ "yarn", "start" ]

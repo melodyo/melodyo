@@ -2,8 +2,8 @@
 FROM node:13-alpine
 
 # create destination directory
-RUN mkdir -p /codes/nuxt-app
-WORKDIR /codes
+RUN mkdir -p /app
+WORKDIR /app
 
 # update and install dependency
 RUN apk update && apk upgrade

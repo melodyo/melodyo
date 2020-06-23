@@ -7,18 +7,7 @@ services:
     container_name: melodyo
     restart: always
     volumes:
-      - melodyo-web-volume:/app
       - /app/node_modules
-    networks:
-      - melodyo-front
-  nginx:
-    image: nginx:1.19
-    command: [nginx-debug, '-g', 'daemon off;']
-    volumes:
-      - ./nginx/nginx.conf:/etc/nginx/nginx.conf
-      - melodyo-web-volume/dist:/var/www/static
-    depends_on:
-      - app
     networks:
       - melodyo-front
 

@@ -19,5 +19,6 @@ RUN yarn build
 
 EXPOSE 80
 ENV NUXT_PORT=80
+ENV HOST 0.0.0.0
 
 CMD [ "yarn", "start" ]

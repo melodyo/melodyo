@@ -1,5 +1,5 @@
 # Dockerfile
-FROM node:13-alpine
+FROM node:14-alpine
 
 # create destination directory
 RUN mkdir -p /app
@@ -10,12 +10,12 @@ RUN apk update && apk upgrade
 RUN apk add git
 
 # install packages
-COPY package.json ./
-COPY yarn.lock ./
+COPY package.json .
+COPY yarn.lock .
 RUN yarn install
 
 # copy project to directory
-COPY ./ .
+COPY . .
 RUN yarn build
 
 EXPOSE 80

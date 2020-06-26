@@ -2,7 +2,6 @@ export default [
 	'~/assets/css/bootstrap.min.css',
 	'~/assets/css/animate.min.css',
 	'~/assets/css/bootstrap-select.min.css',
-	'~/assets/css/bootstrap-datepicker.min.css',
 	'~/assets/css/magnific-popup.css',
 	'~/assets/css/owl.carousel.min.css',
 	'~/assets/css/owl.theme.default.min.css',

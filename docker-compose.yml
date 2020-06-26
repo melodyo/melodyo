@@ -6,8 +6,6 @@ services:
     image: melodyo/melodyo
     container_name: melodyo
     restart: always
-    ports:
-      - 0.0.0.0:3000:80
     volumes:
       - /app/node_modules
     networks:

@@ -10,7 +10,8 @@ RUN apk update && apk upgrade
 RUN apk add git
 
 # install packages
-COPY package*.json ./
+COPY package.json ./
+COPY yarn.lock ./
 RUN yarn install
 
 # copy project to directory

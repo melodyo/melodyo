@@ -1,7 +1,11 @@
 <template>
 	<div class="main-nav__main-navigation">
 		<ul class="main-nav__navigation-box">
-			<li v-for="(item, index) in $t('layouts.navbar.items')" :key="index">
+			<li
+				v-for="(item, index) in $t('layouts.navbar.items')"
+				:key="index"
+				class="main-nav__item"
+			>
 				<a
 					v-scroll-to="{
 						el: item.href,
@@ -18,3 +22,9 @@
 <script>
 export default {}
 </script>
+
+<style lang="scss" scoped>
+.main-nav__item {
+	cursor: pointer;
+}
+</style>

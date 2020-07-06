@@ -6,7 +6,7 @@
 					v-scroll-to="{
 						el: item.href,
 						duration: 1000,
-						offset: -200
+						offset: -50
 					}"
 					v-text="item.title"
 				/>

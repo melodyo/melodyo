@@ -3,10 +3,10 @@ export default {
 		download: 'Download App',
 		items: [
 			{ title: 'Home', href: 'body' },
-			{ title: 'Features', href: '#features-section' },
-			{ title: 'Team', href: '#team-section' },
-			{ title: 'Testimonials', href: '#testimonials-section' },
-			{ title: 'Screens', href: '#screens-section' }
+			{ title: 'Features', href: '.service-one' },
+			{ title: 'Team', href: '.team-one' },
+			{ title: 'Testimonials', href: '.testimonials-one' },
+			{ title: 'Screens', href: '.app-shot-one' }
 		]
 	},
 	socials: [

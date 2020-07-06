@@ -1,13 +1,10 @@
 <template>
-	<header class="site-header-one stricky site-header-one__fixed-top">
+	<header
+		class="site-header-one stricky site-header-one__fixed-top"
+		:class="{ 'stricked-menu stricky-fixed': scrolled }"
+	>
 		<div class="container-fluid">
-			<div class="site-header-one__logo">
-				<a href="index.html">
-					<img src="~/assets/images/logo.png" width="56" alt="" />
-				</a>
-				<span class="side-menu__toggler"><i class="fa fa-bars"></i></span
-				><!-- /.side-menu__toggler -->
-			</div>
+			<navbar-brand />
 			<!-- /.site-header-one__logo -->
 			<div class="main-nav__main-navigation">
 				<ul class="main-nav__navigation-box">
@@ -28,19 +25,34 @@
 				</ul>
 				<!-- /.main-nav__navigation-box -->
 			</div>
+
 			<!-- /.main-nav__main-navigation -->
 			<div class="main-nav__right">
 				<a href="#" class="thm-btn main-nav__btn"><span>Download App</span></a>
 			</div>
 			<!-- /.main-nav__right -->
 		</div>
-		<!-- /.container-fluid -->
 	</header>
-	<!-- /.site-header-one -->
 </template>
 
 <script>
-export default {}
+import NavbarBrand from '~/components/layouts/navbar/NavbarBrand.vue'
+
+export default {
+	components: { NavbarBrand },
+	data: () => ({ scrolled: false }),
+	mounted() {
+		document.addEventListener('scroll', this.handleScroll)
+	},
+	destroyed() {
+		document.removeEventListener('scroll', this.handleScroll)
+	},
+	methods: {
+		handleScroll() {
+			this.scrolled = window.scrollY > screen.height / 8
+		}
+	}
+}
 </script>
 
 <style></style>

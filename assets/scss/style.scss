@@ -247,6 +247,9 @@ body {
 	font-size: 18px;
 	line-height: 36px;
 	font-weight: 500;
+	&:dir(rtl) {
+		text-align: right;
+	}
 }
 a {
 	&:active {
@@ -911,20 +914,20 @@ a {
 	position: absolute;
 }
 .banner-one__bg-shape-1 {
-	left: 0;
 	bottom: -230px;
-	-webkit-transform-origin: center bottom;
 	transform-origin: center bottom;
-	-webkit-animation-fill-mode: both;
 	animation-fill-mode: both;
-	-webkit-animation-name: bounce;
 	animation-name: bounce;
-	-webkit-animation-timing-function: ease-out;
 	animation-timing-function: ease-out;
-	-webkit-animation-duration: 5s;
 	animation-duration: 5s;
-	-webkit-animation-iteration-count: infinite;
 	animation-iteration-count: infinite;
+	&:dir(ltr) {
+		left: 0;
+	}
+	&:dir(rtl) {
+		right: 0;
+		transform: rotateY(180deg);
+	}
 }
 .banner-one__bg {
 	position: absolute;
@@ -970,9 +973,13 @@ a {
 .banner-one__moc {
 	position: absolute;
 	top: -6.5%;
-	right: -1.75%;
-	-webkit-animation: ImgBounce 5s ease-in-out 0s infinite alternate;
 	animation: ImgBounce 5s ease-in-out 0s infinite alternate;
+	&:dir(ltr) {
+		right: -1.75%;
+	}
+	&:dir(rtl) {
+		left: -1.75%;
+	}
 }
 .banner-one__mc-form {
 	display: -webkit-box;

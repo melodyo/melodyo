@@ -3427,9 +3427,14 @@ a {
 .testimonials-one__pagination-wrap {
 	position: absolute;
 	bottom: 18px;
-	right: 15px;
 	background-color: $background_color_9;
 	z-index: 11;
+	&:dir(ltr) {
+		right: 15px;
+	}
+	&:dir(rtl) {
+		left: 15px;
+	}
 }
 .testimonials-one__image {
 	position: relative;
@@ -3453,20 +3458,22 @@ a {
 .testimonials-one__icon {
 	position: absolute;
 	top: 50%;
-	left: 0;
 	z-index: 10;
-	-webkit-transform: translateY(-50%) translateX(-50%);
-	transform: translateY(-50%) translateX(-50%);
-	display: -webkit-box;
 	display: flex;
-	-webkit-box-pack: center;
 	justify-content: center;
-	-webkit-box-align: center;
 	align-items: center;
 	border-radius: 50%;
 	width: 192px;
 	height: 192px;
 	border: 27px solid #f6f6fb;
+	&:dir(ltr) {
+		left: 0;
+		transform: translateY(-50%) translateX(-50%);
+	}
+	&:dir(rtl) {
+		right: 0;
+		transform: translateY(-50%) translateX(50%);
+	}
 	background-image: -webkit-gradient(
 		linear,
 		left top,

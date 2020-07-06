@@ -665,20 +665,31 @@ a {
 .site-header-one {
 	border-bottom: 1px solid rgba(0, 0, 0, 0.1);
 	.container-fluid {
-		display: -webkit-box;
 		display: flex;
-		-webkit-box-align: center;
 		align-items: center;
-		flex-wrap: wrap;
-		padding-left: 15px;
-		padding-right: 15px;
 		width: 100%;
+		flex-wrap: wrap;
 		max-width: 1450px;
-		margin-left: 100px;
-		margin-right: auto;
+		&:dir(ltr) {
+			padding-left: 15px;
+			padding-right: 15px;
+			margin-left: 100px;
+			margin-right: auto;
+		}
+		&:dir(rtl) {
+			padding-right: 15px;
+			padding-left: 15px;
+			margin-right: 100px;
+			margin-left: auto;
+		}
 	}
 	.main-nav__right {
-		margin-left: auto;
+		&:dir(ltr) {
+			margin-left: auto;
+		}
+		&:dir(rtl) {
+			margin-right: auto;
+		}
 	}
 }
 .site-header-one__fixed-top {
@@ -704,11 +715,14 @@ a {
 		list-style: none;
 	}
 	.main-nav__navigation-box {
-		display: -webkit-box;
 		display: flex;
-		-webkit-box-align: center;
 		align-items: center;
-		margin-left: 130px;
+		&:dir(ltr) {
+			margin-left: 130px;
+		}
+		&:dir(rtl) {
+			margin-right: 130px;
+		}
 		> li {
 			padding: 39px 0;
 			position: relative;
@@ -811,7 +825,12 @@ a {
 			}
 		}
 		> li + li {
-			margin-left: 64px;
+			&:dir(rtl) {
+				margin-right: 64px;
+			}
+			&:dir(ltr) {
+				margin-left: 64px;
+			}
 		}
 		> li.current {
 			> a {

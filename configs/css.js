@@ -6,7 +6,7 @@ export default [
 	'~/assets/css/owl.carousel.min.css',
 	'~/assets/css/owl.theme.default.min.css',
 	'~/assets/css/swiper.min.css',
-	'~/assets/css/style.css',
+	'~/assets/scss/style.scss',
 	'~/assets/css/responsive.css',
 	'~/assets/scss/fonts.scss',
 	'~/assets/css/apton-icons.css',

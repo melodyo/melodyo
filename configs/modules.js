@@ -1,1 +1,7 @@
-export default ['@nuxtjs/axios', '@nuxtjs/pwa', '@nuxtjs/dotenv', 'nuxt-i18n']
+export default [
+	'nuxt-i18n',
+	'@nuxtjs/pwa',
+	'@nuxtjs/axios',
+	'@nuxtjs/dotenv',
+	'vue-scrollto/nuxt'
+]

@@ -1,4 +1,14 @@
 export default {
+	navbar: {
+		download: 'Download App',
+		items: [
+			{ title: 'Home', href: 'body' },
+			{ title: 'Features', href: '.service-one' },
+			{ title: 'Team', href: '.team-one' },
+			{ title: 'Testimonials', href: '.testimonials-one' },
+			{ title: 'Screens', href: '.app-shot-one' }
+		]
+	},
 	socials: [
 		{
 			icon: 'fab fa-linkedin-in',

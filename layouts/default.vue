@@ -15,7 +15,7 @@
 </template>
 
 <script>
-import NavbarLayout from '~/components/layouts/Navbar.vue'
+import NavbarLayout from '~/components/layouts/navbar/Navbar.vue'
 import FooterLayout from '~/components/layouts/Footer/Footer.vue'
 import PreLoader from '~/components/layouts/PreLoader.vue'
 

@@ -1,0 +1,34 @@
+<template>
+	<header
+		class="site-header-one stricky site-header-one__fixed-top"
+		:class="{ 'stricked-menu stricky-fixed': scrolled }"
+	>
+		<div class="container-fluid">
+			<navbar-brand />
+			<navbar-items />
+			<navbar-download />
+		</div>
+	</header>
+</template>
+
+<script>
+import NavbarBrand from '~/components/layouts/navbar/NavbarBrand.vue'
+import NavbarItems from '~/components/layouts/navbar/NavbarItems.vue'
+import NavbarDownload from '~/components/layouts/navbar/NavbarDownload.vue'
+
+export default {
+	components: { NavbarBrand, NavbarItems, NavbarDownload },
+	data: () => ({ scrolled: false }),
+	mounted() {
+		document.addEventListener('scroll', this.handleScroll)
+	},
+	destroyed() {
+		document.removeEventListener('scroll', this.handleScroll)
+	},
+	methods: {
+		handleScroll() {
+			this.scrolled = window.scrollY > screen.height / 8
+		}
+	}
+}
+</script>

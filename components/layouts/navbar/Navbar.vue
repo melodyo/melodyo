@@ -5,6 +5,7 @@
 	>
 		<div class="container-fluid">
 			<navbar-brand />
+
 			<!-- /.site-header-one__logo -->
 			<div class="main-nav__main-navigation">
 				<ul class="main-nav__navigation-box">
@@ -26,20 +27,17 @@
 				<!-- /.main-nav__navigation-box -->
 			</div>
 
-			<!-- /.main-nav__main-navigation -->
-			<div class="main-nav__right">
-				<a href="#" class="thm-btn main-nav__btn"><span>Download App</span></a>
-			</div>
-			<!-- /.main-nav__right -->
+			<navbar-download />
 		</div>
 	</header>
 </template>
 
 <script>
 import NavbarBrand from '~/components/layouts/navbar/NavbarBrand.vue'
+import NavbarDownload from '~/components/layouts/navbar/NavbarDownload.vue'
 
 export default {
-	components: { NavbarBrand },
+	components: { NavbarBrand, NavbarDownload },
 	data: () => ({ scrolled: false }),
 	mounted() {
 		document.addEventListener('scroll', this.handleScroll)
@@ -54,5 +52,3 @@ export default {
 	}
 }
 </script>
-
-<style></style>

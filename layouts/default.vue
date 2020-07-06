@@ -8,9 +8,7 @@
 			<footer-layout />
 		</div>
 
-		<a href="#" data-target="html" class="scroll-to-target scroll-to-top">
-			<i class="fa fa-angle-up" />
-		</a>
+		<scroll-to-top />
 	</div>
 </template>
 
@@ -18,9 +16,10 @@
 import NavbarLayout from '~/components/layouts/navbar/Navbar.vue'
 import FooterLayout from '~/components/layouts/Footer/Footer.vue'
 import PreLoader from '~/components/layouts/PreLoader.vue'
+import ScrollToTop from '~/components/layouts/ScrollToTop.vue'
 
 export default {
-	components: { NavbarLayout, FooterLayout, PreLoader },
+	components: { NavbarLayout, FooterLayout, PreLoader, ScrollToTop },
 	head() {
 		return {
 			htmlAttrs: {

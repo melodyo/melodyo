@@ -2594,8 +2594,14 @@ a {
 }
 .cta-one__moc {
 	position: absolute;
-	left: -190px;
 	bottom: -150px;
+	&:dir(ltr) {
+		left: -190px;
+	}
+	&:dir(rtl) {
+		right: -190px;
+		transform: rotateY(180deg);
+	}
 	img {
 		-webkit-animation: ImgBounce 5s ease-in-out 0s infinite alternate;
 		animation: ImgBounce 5s ease-in-out 0s infinite alternate;

@@ -1,4 +1,7 @@
 export default {
+	navbar: {
+		download: 'Download App'
+	},
 	socials: [
 		{
 			icon: 'fab fa-linkedin-in',

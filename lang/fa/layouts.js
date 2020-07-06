@@ -1,12 +1,12 @@
 export default {
 	navbar: {
-		download: 'Download App',
+		download: 'دانلود اپلیکیشن',
 		items: [
-			{ title: 'Home', href: 'body' },
-			{ title: 'Features', href: '.service-one' },
-			{ title: 'Team', href: '.team-one' },
-			{ title: 'Testimonials', href: '.testimonials-one' },
-			{ title: 'Screens', href: '.app-shot-one' }
+			{ title: 'خانه', href: 'body' },
+			{ title: 'ویژگی ها', href: '.service-one' },
+			{ title: 'تیم', href: '.team-one' },
+			{ title: 'توصیفات', href: '.testimonials-one' },
+			{ title: 'دمو', href: '.app-shot-one' }
 		]
 	},
 	socials: [

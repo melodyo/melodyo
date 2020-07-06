@@ -2,13 +2,12 @@ export default {
 	index: {
 		banner: {
 			title: 'هر روز با<br />ملودیو<br />موسیقی<br />گوش دهید',
-			subtitle:
-				'Nulla facilisi. Proin felis neque, suscipit egestas erat a <br /> tincidunt finibus magna consectetur lacus.',
+			subtitle: 'دسترسی نامحدود به تعداد زیادی از موسیقی بی کلام',
 			discover: 'بیشتر پیدا کن'
 		},
 		services: {
-			title: 'Feature List',
-			subtitle: 'Melodyo Providing You <br /> Best Features',
+			title: 'لیست ویژگی ها',
+			subtitle: 'ملودیو بهترین ویژگی ها را<br />در اختیار شما قرار می دهد',
 			items: [
 				{
 					title: 'Lots of variety of songs',
@@ -37,8 +36,8 @@ export default {
 			]
 		},
 		category: {
-			title: 'Powerful Application for <br /> Your Projects',
-			subtitle: 'Best Application',
+			title: 'برنامه قدرتمند برای <br /> پروژه های شما',
+			subtitle: 'بهترین برنامه',
 			description:
 				'Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.',
 			discover: 'Discover More',
@@ -49,11 +48,11 @@ export default {
 			]
 		},
 		team: {
-			title: 'Team Members',
-			subtitle: 'Expert People',
+			title: 'اعضای تیم ما',
+			subtitle: 'افراد متخصص',
 			members: [
 				{
-					name: 'Hamid Nasr',
+					name: 'حمید نصر اصفهانی',
 					bio: 'FullStack Developer',
 					image: 'hamidne',
 					socials: [
@@ -65,7 +64,7 @@ export default {
 					]
 				},
 				{
-					name: 'Mohammad Nasr',
+					name: 'محمد نصر اصفهانی',
 					bio: 'Flutter Developer',
 					image: 'mohammadne',
 					socials: [
@@ -79,29 +78,29 @@ export default {
 			]
 		},
 		testimonials: {
-			title: '	What Our Customers Are <br /> Talking About',
-			subtitle: 'Our Testimonials',
+			title: 'آنچه مشتریان ما <br /> در مورد آن صحبت می کنند',
+			subtitle: 'توصیفات ما',
 			details: [
 				{
 					image: 'mohammad-motamedi',
-					name: 'Mohammad Motamedi',
+					name: 'محمد معتمدی',
 					description: ''
 				},
 				{
 					image: 'arya-aziminejad',
-					name: 'Arya Aziminejad',
+					name: 'آریا عظیمی نژاد',
 					description: ''
 				},
 				{
 					image: 'mohammad-reza-shajarian',
-					name: 'Mohammad Reza Shajarian',
+					name: 'محمد رضا شجریان',
 					description: ''
 				}
 			]
 		},
 		mockup: {
-			title: 'Checkout Our Application <br />Interface Look',
-			subtitle: 'Application Screenshots',
+			title: 'پرداخت برنامه ما <br /> نگاه رابط',
+			subtitle: 'عکس های برنامه',
 			images: [
 				'home',
 				'most-view',
@@ -113,8 +112,8 @@ export default {
 			]
 		},
 		faq: {
-			title: 'Want to Ask Something <br /> From Appton?',
-			subtitle: 'Frequently Asked Questions',
+			title: 'آیا می خواهید چیزی را <br /> از ملودیو بپرسید؟',
+			subtitle: 'سوالات متداول',
 			questions: [
 				{
 					question:
@@ -140,12 +139,13 @@ export default {
 			]
 		},
 		download: {
-			title: 'Download our App Today & <br /> Experience Endless Possibilities',
-			subtitle: 'and get started with a free 1 month trial for your business'
+			title:
+				'برنامه امروز ما را دانلود کنید و <br /> تجربه امکانات بی پایان را تجربه کنید',
+			subtitle: 'و با یک آزمایش 1 ماهه رایگان برای تجارت خود شروع کنید'
 		},
 		email: {
-			input: 'Enter your email address',
-			register: 'Register Now'
+			input: 'آدرس ایمیل خود را وارد کنید',
+			register: 'اکنون ثبت نام کنید'
 		}
 	}
 }

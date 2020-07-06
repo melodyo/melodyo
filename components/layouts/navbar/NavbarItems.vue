@@ -1,19 +1,15 @@
 <template>
 	<div class="main-nav__main-navigation">
 		<ul class="main-nav__navigation-box">
-			<li>
-				<a href="index.html">Home</a>
-			</li>
-			<li><a href="#features">Features</a></li>
-			<li><a href="#pricing">Pricing</a></li>
-			<li><a href="#team">Team</a></li>
-			<li><a href="#screens">Screens</a></li>
-			<li class="dropdown">
-				<a href="blog.html">News</a>
-				<ul>
-					<li><a href="blog.html">News</a></li>
-					<li><a href="blog-details.html">News Details</a></li>
-				</ul>
+			<li v-for="(item, index) in $t('layouts.navbar.items')" :key="index">
+				<a
+					v-scroll-to="{
+						el: item.href,
+						duration: 1000,
+						offset: -200
+					}"
+					v-text="item.title"
+				/>
 			</li>
 		</ul>
 	</div>
@@ -22,5 +18,3 @@
 <script>
 export default {}
 </script>
-
-<style lang="scss" scoped></style>

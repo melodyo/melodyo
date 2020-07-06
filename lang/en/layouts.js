@@ -1,6 +1,13 @@
 export default {
 	navbar: {
-		download: 'Download App'
+		download: 'Download App',
+		items: [
+			{ title: 'Home', href: 'body' },
+			{ title: 'Features', href: '#features-section' },
+			{ title: 'Team', href: '#team-section' },
+			{ title: 'Testimonials', href: '#testimonials-section' },
+			{ title: 'Screens', href: '#screens-section' }
+		]
 	},
 	socials: [
 		{

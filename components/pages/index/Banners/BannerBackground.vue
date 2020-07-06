@@ -1,6 +1,6 @@
 <template>
 	<div>
-		<div class="banner-one__bg-shape__warpper">
+		<div class="banner-one__bg-shape__warpper position-absolute">
 			<img
 				src="~assets/images/shapes/banner-shape-1-1.png"
 				class="banner-one__bg-shape-1"
@@ -18,7 +18,6 @@ export default {}
 <style lang="scss" scoped>
 .banner-one__bg-shape__warpper {
 	bottom: -230px;
-	position: absolute;
 	&:dir(ltr) {
 		left: 0;
 	}

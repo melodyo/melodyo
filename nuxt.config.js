@@ -8,7 +8,7 @@ import modules from './configs/modules'
 import buildModules from './configs/buildModules'
 
 export default {
-	mode: 'universal',
+	ssr: true,
 
 	css,
 	i18n,

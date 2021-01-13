@@ -24,7 +24,7 @@
 </template>
 
 <script>
-import { Swiper } from 'swiper'
+import Swiper from 'swiper'
 import TestimonialsQoute from '~/components/pages/index/Testimonials/TestimonialsQoute.vue'
 import TestimonialsImages from '~/components/pages/index/Testimonials/TestimonialsImages.vue'
 import TestimonialsCarousel from '~/components/pages/index/Testimonials/TestimonialsCarousel.vue'

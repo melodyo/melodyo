@@ -78,7 +78,7 @@ export default {
 			]
 		},
 		testimonials: {
-			title: '	What Our Customers Are <br /> Talking About',
+			title: 'What Our Customers Are <br /> Talking About',
 			subtitle: 'Our Testimonials',
 			details: [
 				{

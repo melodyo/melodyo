@@ -5,7 +5,8 @@ module.exports = {
 		node: true
 	},
 	parserOptions: {
-		parser: '@babel/eslint-parser'
+		parser: '@babel/eslint-parser',
+		requireConfigFile: false
 	},
 	extends: [
 		'@nuxtjs',
@@ -30,6 +31,7 @@ module.exports = {
 				svg: 'always',
 				math: 'always'
 			}
-		]
+		],
+		'vue/no-v-html': 0
 	}
 }

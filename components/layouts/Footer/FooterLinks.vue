@@ -2,7 +2,9 @@
 	<div class="col-lg-5">
 		<div class="footer-widget__links-wrap">
 			<div class="footer-widget">
-				<h3 class="footer-widget__title">Company</h3>
+				<h3 class="footer-widget__title">
+					Company
+				</h3>
 				<ul class="list-unstyled footer-widget__links-list">
 					<li><a href="#">About</a></li>
 					<li><a href="#">Our Team</a></li>
@@ -12,7 +14,9 @@
 			</div>
 
 			<div class="footer-widget">
-				<h3 class="footer-widget__title">Explore</h3>
+				<h3 class="footer-widget__title">
+					Explore
+				</h3>
 				<ul class="list-unstyled footer-widget__links-list">
 					<li><a href="#">News</a></li>
 					<li><a href="#">Features</a></li>
@@ -22,7 +26,9 @@
 			</div>
 
 			<div class="footer-widget">
-				<h3 class="footer-widget__title">Links</h3>
+				<h3 class="footer-widget__title">
+					Links
+				</h3>
 				<ul class="list-unstyled footer-widget__links-list">
 					<li><a href="#">Help</a></li>
 					<li><a href="#">Privacy Policy</a></li>

@@ -14,7 +14,7 @@
 						<div class="cta-two__icon-wrap">
 							<div class="cta-two__icon-single">
 								<div class="cta-two__icon">
-									<i class="apton-icon-app-development"></i>
+									<i class="apton-icon-app-development" />
 								</div>
 								<h3>
 									Responsive <br />
@@ -23,7 +23,7 @@
 							</div>
 							<div class="cta-two__icon-single">
 								<div class="cta-two__icon">
-									<i class="apton-icon-computer-graphic1"></i>
+									<i class="apton-icon-computer-graphic1" />
 								</div>
 								<h3>
 									Online <br />
@@ -38,9 +38,10 @@
 								dummy text of the printing laborum perspiciatis unde.
 							</p>
 						</div>
-						<a href="#" class="thm-btn cta-two__btn"
-							><span>Discover More</span></a
-						>
+						<a
+							href="#"
+							class="thm-btn cta-two__btn"
+						><span>Discover More</span></a>
 					</div>
 				</div>
 				<div class="col-lg-6 ">

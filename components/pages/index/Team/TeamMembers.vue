@@ -6,7 +6,7 @@
 			class="col-lg-3 col-md-6 col-sm-12"
 		>
 			<div class="team-one__single">
-				<div class="team-one__circle"></div>
+				<div class="team-one__circle" />
 				<div class="team-one__inner">
 					<h3 v-text="member.name" />
 					<p v-text="member.bio" />

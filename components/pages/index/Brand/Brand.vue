@@ -3,7 +3,7 @@
 		<div class="container">
 			<div
 				class="brand-one__carousel owl-carousel thm__owl-carousel owl-theme"
-				data-options='{"loop": true, "autoplay": true, "autoplayHoverPause": true, "autoplayTimeout": 5000, "items": 5, "dots": false, "nav": false, "margin": 100, "smartSpeed": 700, "responsive": { "0": {"items": 2, "margin": 30}, "480": {"items": 3, "margin": 30}, "991": {"items": 4, "margin": 50}, "1199": {"items": 5, "margin": 100}}}'
+				data-options="{&quot;loop&quot;: true, &quot;autoplay&quot;: true, &quot;autoplayHoverPause&quot;: true, &quot;autoplayTimeout&quot;: 5000, &quot;items&quot;: 5, &quot;dots&quot;: false, &quot;nav&quot;: false, &quot;margin&quot;: 100, &quot;smartSpeed&quot;: 700, &quot;responsive&quot;: { &quot;0&quot;: {&quot;items&quot;: 2, &quot;margin&quot;: 30}, &quot;480&quot;: {&quot;items&quot;: 3, &quot;margin&quot;: 30}, &quot;991&quot;: {&quot;items&quot;: 4, &quot;margin&quot;: 50}, &quot;1199&quot;: {&quot;items&quot;: 5, &quot;margin&quot;: 100}}}"
 			>
 				<div class="item">
 					<img src="~assets/images/resources/brand-1-1.png" alt="" />

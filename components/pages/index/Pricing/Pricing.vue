@@ -14,13 +14,17 @@
 				class="list-inline text-center switch-toggler-list"
 				role="tablist"
 			>
-				<li class="month active"><a href="#">Monthly</a></li>
+				<li class="month active">
+					<a href="#">Monthly</a>
+				</li>
 				<li>
 					<label class="switch on">
-						<span class="slider round"></span>
+						<span class="slider round" />
 					</label>
 				</li>
-				<li class="year"><a href="#">Annualy</a></li>
+				<li class="year">
+					<a href="#">Annualy</a>
+				</li>
 			</ul>
 
 			<div class="tabed-content">
@@ -28,7 +32,7 @@
 					<div class="row">
 						<div class="col-lg-4 animated fadeInLeft">
 							<div class="pricing-one__single">
-								<div class="pricing-one__circle"></div>
+								<div class="pricing-one__circle" />
 
 								<div class="pricing-one__inner">
 									<p>Basic Pack</p>
@@ -40,9 +44,10 @@
 										<li>Full access</li>
 									</ul>
 
-									<a href="#" class="thm-btn pricing-one__btn"
-										><span>Choose Plan</span></a
-									>
+									<a
+										href="#"
+										class="thm-btn pricing-one__btn"
+									><span>Choose Plan</span></a>
 
 									<span>No hidden charges!</span>
 								</div>
@@ -51,7 +56,7 @@
 
 						<div class="col-lg-4 animated fadeInUp">
 							<div class="pricing-one__single">
-								<div class="pricing-one__circle"></div>
+								<div class="pricing-one__circle" />
 
 								<div class="pricing-one__inner">
 									<p>Standard Pack</p>
@@ -63,9 +68,10 @@
 										<li>Full access</li>
 									</ul>
 
-									<a href="#" class="thm-btn pricing-one__btn"
-										><span>Choose Plan</span></a
-									>
+									<a
+										href="#"
+										class="thm-btn pricing-one__btn"
+									><span>Choose Plan</span></a>
 
 									<span>No hidden charges!</span>
 								</div>
@@ -74,7 +80,7 @@
 
 						<div class="col-lg-4 animated fadeInRight">
 							<div class="pricing-one__single">
-								<div class="pricing-one__circle"></div>
+								<div class="pricing-one__circle" />
 
 								<div class="pricing-one__inner">
 									<p>Ultimate Pack</p>
@@ -86,9 +92,10 @@
 										<li>Full access</li>
 									</ul>
 
-									<a href="#" class="thm-btn pricing-one__btn"
-										><span>Choose Plan</span></a
-									>
+									<a
+										href="#"
+										class="thm-btn pricing-one__btn"
+									><span>Choose Plan</span></a>
 
 									<span>No hidden charges!</span>
 								</div>
@@ -101,7 +108,7 @@
 					<div class="row">
 						<div class="col-lg-4 animated fadeInLeft">
 							<div class="pricing-one__single">
-								<div class="pricing-one__circle"></div>
+								<div class="pricing-one__circle" />
 
 								<div class="pricing-one__inner">
 									<p>Basic Pack</p>
@@ -113,9 +120,10 @@
 										<li>Full access</li>
 									</ul>
 
-									<a href="#" class="thm-btn pricing-one__btn"
-										><span>Choose Plan</span></a
-									>
+									<a
+										href="#"
+										class="thm-btn pricing-one__btn"
+									><span>Choose Plan</span></a>
 
 									<span>No hidden charges!</span>
 								</div>
@@ -124,7 +132,7 @@
 
 						<div class="col-lg-4 animated fadeInUp">
 							<div class="pricing-one__single">
-								<div class="pricing-one__circle"></div>
+								<div class="pricing-one__circle" />
 
 								<div class="pricing-one__inner">
 									<p>Standard Pack</p>
@@ -136,9 +144,10 @@
 										<li>Full access</li>
 									</ul>
 
-									<a href="#" class="thm-btn pricing-one__btn"
-										><span>Choose Plan</span></a
-									>
+									<a
+										href="#"
+										class="thm-btn pricing-one__btn"
+									><span>Choose Plan</span></a>
 
 									<span>No hidden charges!</span>
 								</div>
@@ -147,7 +156,7 @@
 
 						<div class="col-lg-4 animated fadeInRight">
 							<div class="pricing-one__single">
-								<div class="pricing-one__circle"></div>
+								<div class="pricing-one__circle" />
 
 								<div class="pricing-one__inner">
 									<p>Ultimate Pack</p>
@@ -159,9 +168,10 @@
 										<li>Full access</li>
 									</ul>
 
-									<a href="#" class="thm-btn pricing-one__btn"
-										><span>Choose Plan</span></a
-									>
+									<a
+										href="#"
+										class="thm-btn pricing-one__btn"
+									><span>Choose Plan</span></a>
 
 									<span>No hidden charges!</span>
 								</div>

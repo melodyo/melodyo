@@ -3,7 +3,9 @@ import BannerVideo from './BannerVideo.vue'
 
 /* #region  Test setup */
 const factory = () => {
-	return shallowMount(BannerVideo)
+	return shallowMount(BannerVideo, {
+		directives: { ScrollTo: jest.fn() }
+	})
 }
 /* #endregion */
 

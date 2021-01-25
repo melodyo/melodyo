@@ -18,7 +18,7 @@
     "@nuxtjs/pwa": "3.3.4",
     "nuxt": "^2.14.12",
     "nuxt-i18n": "^6.18.0",
-    "swiper": "^5.4.1",
+    "swiper": "^6.4.8",
     "vue-scrollto": "^2.20.0"
   },
   "devDependencies": {

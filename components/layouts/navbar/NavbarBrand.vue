@@ -1,7 +1,7 @@
 <template>
 	<div class="site-header-one__logo">
 		<nuxt-link :to="localePath({ name: 'index' })">
-			<img src="~/assets/images/logo.png" width="56" alt="" />
+			<img src="~/assets/images/logo.jpg" class="rounded" width="56" alt="" />
 		</nuxt-link>
 		<span class="side-menu__toggler">
 			<i class="fa fa-bars" />

@@ -7,7 +7,7 @@
 					:key="index"
 					class="swiper-slide"
 				>
-					<img :src="image(item)" alt="Awesome Image" />
+					<img :src="image(item)" class="mockup-image" :alt="item" />
 				</div>
 			</div>
 			<div class="app-shot-one__pagination-wrap">
@@ -55,7 +55,7 @@ export default {
 	},
 	methods: {
 		image(name) {
-			return require(`~/assets/images/app-shots/${name}.png`)
+			return require(`~/assets/images/app-shots/${name}.jpg`)
 		}
 	}
 }
@@ -69,5 +69,9 @@ export default {
 	&:before {
 		background-image: url(~assets/images/app-shots/app-screen-moc6.png);
 	}
+}
+
+.mockup-image {
+	border-radius: 1rem;
 }
 </style>

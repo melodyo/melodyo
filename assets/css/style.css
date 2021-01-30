@@ -4086,8 +4086,8 @@ a:visited {
 	position: absolute;
 	top: 50%;
 	left: 50%;
-	-webkit-transform: translate(-50%, -50%);
-	transform: translate(-50%, -50%);
+	-webkit-transform: translate(-50%, -45%);
+	transform: translate(-50%, -45%);
 	background-image: url(~assets/images/app-shots/app-screen-moc6.png);
 	background-position: center center;
 	background-repeat: no-repeat;

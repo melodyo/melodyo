@@ -1,0 +1,22 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FunFact.vue should render page 1`] = `
+"<section class=\\"funfact-one\\">
+  <div class=\\"container\\">
+    <div class=\\"row\\">
+      <div class=\\"col-lg-3 col-md-6\\">
+        <fun-fact-item-stub count=\\"4789\\" title=\\"Downloads\\"></fun-fact-item-stub>
+      </div>
+      <div class=\\"col-lg-3 col-md-6\\">
+        <fun-fact-item-stub count=\\"6400\\" title=\\"Likes\\"></fun-fact-item-stub>
+      </div>
+      <div class=\\"col-lg-3 col-md-6\\">
+        <fun-fact-item-stub count=\\"900\\" title=\\"5 Star Rating\\"></fun-fact-item-stub>
+      </div>
+      <div class=\\"col-lg-3 col-md-6\\">
+        <fun-fact-item-stub count=\\"266\\" title=\\"Awards\\"></fun-fact-item-stub>
+      </div>
+    </div>
+  </div>
+</section>"
+`;

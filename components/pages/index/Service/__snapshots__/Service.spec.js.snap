@@ -1,0 +1,13 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Service.vue should render page 1`] = `
+"<section class=\\"service-one\\">
+  <div class=\\"container\\">
+    <div class=\\"block-title text-center\\">
+      <p>pages.index.services.title</p>
+      <h3>pages.index.services.subtitle</h3>
+    </div>
+    <div class=\\"row\\"></div>
+  </div>
+</section>"
+`;

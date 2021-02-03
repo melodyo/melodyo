@@ -95,7 +95,3 @@ sw.*
 *.rar
 *.tar*
 *.7zip
-
-
-# test snapshot
-*.spec.js.snap

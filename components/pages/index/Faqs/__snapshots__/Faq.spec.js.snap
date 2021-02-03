@@ -1,0 +1,13 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Faq.vue should render page 1`] = `
+"<section class=\\"faq-one\\"><img src=\\"test-file-stub\\" alt=\\"\\" class=\\"faq-one__bg-shape-1\\">
+  <div class=\\"container\\">
+    <div class=\\"block-title text-center\\">
+      <p>pages.index.faq.subtitle</p>
+      <h3>pages.index.faq.title</h3>
+    </div>
+    <faq-accrodion-stub></faq-accrodion-stub>
+  </div>
+</section>"
+`;

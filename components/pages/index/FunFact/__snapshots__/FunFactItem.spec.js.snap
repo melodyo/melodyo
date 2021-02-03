@@ -1,0 +1,8 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FunFactItem.vue should render page 1`] = `
+"<div class=\\"funfact-one__single\\">
+  <h3 class=\\"counter\\">0</h3>
+  <p></p>
+</div>"
+`;

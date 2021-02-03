@@ -1,0 +1,10 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TestimonialsCarousel.vue should render page 1`] = `
+"<div class=\\"testimonials-one__carousel\\">
+  <div class=\\"swiper-wrapper\\"></div>
+  <div class=\\"testimonials-one__pagination-wrap\\">
+    <div class=\\"swiper-pagination\\"></div>
+  </div>
+</div>"
+`;

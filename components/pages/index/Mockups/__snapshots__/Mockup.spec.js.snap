@@ -1,0 +1,13 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Mockup.vue should render page 1`] = `
+"<section class=\\"app-shot-one\\">
+  <div class=\\"container-fluid\\">
+    <div class=\\"block-title text-center\\">
+      <p>pages.index.mockup.subtitle</p>
+      <h3>pages.index.mockup.title</h3>
+    </div>
+    <mockup-carousel-stub></mockup-carousel-stub>
+  </div>
+</section>"
+`;

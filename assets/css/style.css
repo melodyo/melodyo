@@ -3141,7 +3141,7 @@ a:visited {
 	color: var(--thm-black);
 }
 
-.cta-three__btn i {
+.cta-three__btn img {
 	position: absolute;
 	z-index: 10;
 	top: 50%;

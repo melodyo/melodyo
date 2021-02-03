@@ -7,12 +7,7 @@
 				class="swiper-slide"
 			>
 				<div class="testimonials-one__single">
-					<p class="testimonials-one__text">
-						This is due to their excellent service, competitive pricing and
-						customer support. It’s throughly refresing to get such a personal
-						touch. Duis aute irure dolor in repre henderit in voluptate velit
-						esse cillum dolore eu fugiat nulla pariatur.
-					</p>
+					<p class="testimonials-one__text" v-text="testimonial.description" />
 
 					<h3 class="testimonials-one__title" v-text="testimonial.name" />
 				</div>

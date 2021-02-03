@@ -9,14 +9,13 @@
 		<mockup />
 		<faq />
 		<download />
-		<email />
 	</div>
 </template>
 
 <script>
 import Faq from '~/components/pages/index/Faqs/Faq.vue'
 import Team from '~/components/pages/index/Team/Team.vue'
-import Email from '~/components/pages/index/Emails/Email.vue'
+// import Email from '~/components/pages/index/Emails/Email.vue'
 import Mockup from '~/components/pages/index/Mockups/Mockup.vue'
 import Banner from '~/components/pages/index/Banners/Banner.vue'
 import FunFact from '~/components/pages/index/FunFact/FunFact.vue'
@@ -29,7 +28,6 @@ export default {
 	components: {
 		Faq,
 		Team,
-		Email,
 		Mockup,
 		Banner,
 		FunFact,

@@ -4,7 +4,7 @@
 			<a href="index.html">
 				<img src="~/assets/images/logo.jpg" class="rounded" width="80" alt="" />
 			</a>
-			<strong class="h1">Melodyo</strong>
+			<strong class="h1 ml-3">Melodyo</strong>
 			<p class="pr-4" v-text="$t('layouts.copyright')" />
 		</div>
 	</div>

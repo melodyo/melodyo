@@ -5,15 +5,15 @@
 			<h3 v-html="$t('pages.index.download.title')" />
 			<p v-text="$t('pages.index.download.subtitle')" />
 			<div class="cta-three__btn-wrap">
-				<a href="#" class="cta-three__btn">
-					<i class="fa fa-play" />
+				<a href="https://cafebazaar.ir/app/com.melodyo" target="_blank" class="cta-three__btn">
+					<img src="~/assets/images/stores/cafebazar.png" alt="" />
 					<span>Get in</span>
-					<b>Google Play</b>
+					<b>Cafebazar</b>
 				</a>
-				<a href="#" class="cta-three__btn">
-					<i class="fab fa-apple" />
+				<a href="https://myket.ir/app/com.melodyo" target="_blank" class="cta-three__btn">
+					<img src="~/assets/images/stores/myket.png" alt="" />
 					<span>Get in</span>
-					<b>Apple Store</b>
+					<b>Myket Store</b>
 				</a>
 			</div>
 		</div>

@@ -673,7 +673,7 @@ a {
 		&:dir(ltr) {
 			padding-left: 15px;
 			padding-right: 15px;
-			margin-left: 100px;
+			margin-left: auto;
 			margin-right: auto;
 		}
 		&:dir(rtl) {
@@ -2885,11 +2885,12 @@ a {
 		-webkit-transition: all 500ms ease;
 		transition: all 500ms ease;
 	}
-	i {
+	img {
 		position: absolute;
 		z-index: 10;
 		top: 50%;
-		left: 40px;
+		left: 30px;
+		width: 30px;
 		-webkit-transform: translateY(-50%);
 		transform: translateY(-50%);
 		font-size: 30px;

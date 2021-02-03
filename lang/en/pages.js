@@ -2,7 +2,7 @@ export default {
 	index: {
 		banner: {
 			title: 'Play Music <br /> Every Day with <br /> Melodyo',
-			subtitle: 'Unlimited access to a large number of non-verbal music',
+			subtitle: 'Unlimited access to a large number of instrumental music',
 			discover: 'Discover More'
 		},
 		services: {
@@ -10,41 +10,40 @@ export default {
 			subtitle: 'Melodyo Providing You <br /> Best Features',
 			items: [
 				{
-					title: 'Lots of variety of songs',
+					title: 'Make your beautiful moment',
 					animation: 'fadeInLeft',
-					description: 'Lorem ipsum is are many variations of pass majy.',
+					description: 'Melodyo comes with lots of amazing features, simplicity and powerful team.',
 					icon: 'apton-icon-computer-graphic'
 				},
 				{
-					title: 'Fully Secure',
+					title: 'Access it from anywhere',
 					animation: 'fadeInDown',
-					description: 'Lorem ipsum is are many variations of pass majy.',
+					description: 'Find a whole range of musicians, and enjoy it',
 					icon: 'apton-icon-development'
 				},
 				{
-					title: 'Manage User',
+					title: 'Simple user interface, great user experience',
 					animation: 'fadeInUp',
-					description: 'Lorem ipsum is are many variations of pass majy.',
+					description: 'The simplest way to see and share moments with friends',
 					icon: 'apton-icon-development1'
 				},
 				{
-					title: 'Free app',
+					title: 'Share the moments with friends',
 					animation: 'fadeInRight',
-					description: 'Lorem ipsum is are many variations of pass majy.',
+					description: 'Discover musics by their category, tags and with powerful search feature',
 					icon: 'apton-icon-responsive'
 				}
 			]
 		},
 		category: {
-			title: 'Powerful Application for <br /> Your Projects',
+			title: 'Powerful application for instrumental musics',
 			subtitle: 'Best Application',
-			description:
-				'Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.',
+			description: 'make your good day by listening to instrumental music via Melodyo.',
 			discover: 'Discover More',
 			items: [
-				'Refresing to get such a personal touch.',
-				'Duis aute irure dolor in reprehenderit in voluptate.',
-				'Velit esse cillum dolore eu fugiat nulla pariatur.'
+				'completly free',
+				'professional user interface',
+				'large collection of musics'
 			]
 		},
 		team: {
@@ -84,17 +83,17 @@ export default {
 				{
 					image: 'mohammad-motamedi',
 					name: 'Mohammad Motamedi',
-					description: ''
+					description: 'With Melodyo, it’s easy to find the right music or podcast for every moment'
 				},
 				{
 					image: 'arya-aziminejad',
 					name: 'Arya Aziminejad',
-					description: ''
+					description: 'There are millions of tracks and episodes on Spotify. So whether you’re behind the wheel, working out, partying or relaxing, the right music or podcast is always at your fingertips. Choose what you want to listen to, or let Spotify surprise you.'
 				},
 				{
 					image: 'mohammad-reza-shajarian',
 					name: 'Mohammad Reza Shajarian',
-					description: ''
+					description: 'You can also browse through the collections of friends, artists, and celebrities, or create a radio station and just sit back.'
 				}
 			]
 		},
@@ -123,25 +122,16 @@ export default {
 			subtitle: 'Frequently Asked Questions',
 			questions: [
 				{
-					question:
-						'Pre and post launch mobile app marketing pitfalls to avoid',
-					answer:
-						'There are many variations of passages of available but majority have alteration in some by inject humour or random words. Lorem ipsum dolor sit amet.'
+					question: 'is melodyo msuics free?',
+					answer: 'absolutely, all the musics are free and you have ultimate access to them.'
 				},
 				{
-					question: 'Boostup your application traffic is just a step away',
-					answer:
-						'There are many variations of passages of available but majority have alteration in some by inject humour or random words. Lorem ipsum dolor sit amet.'
+					question: 'does it support headphone-actions ?',
+					answer: 'yes, you can handle your playing playlist or album via headphone and headset-clicks.'
 				},
 				{
-					question: 'How to update application new features',
-					answer:
-						'There are many variations of passages of available but majority have alteration in some by inject humour or random words. Lorem ipsum dolor sit amet.'
-				},
-				{
-					question: 'How to connect with the support to improve app experience',
-					answer:
-						'There are many variations of passages of available but majority have alteration in some by inject humour or random words. Lorem ipsum dolor sit amet.'
+					question: 'is it available for both android and ios?',
+					answer: 'android version is in action and ios version is in development.'
 				}
 			]
 		},

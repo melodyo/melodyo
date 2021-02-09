@@ -19,7 +19,7 @@
     "nuxt": "^2.14.12",
     "nuxt-i18n": "^6.18.0",
     "swiper": "^5.4.1",
-    "ufo": "^0.5.4",
+    "ufo": "^0.6.4",
     "vue-scrollto": "^2.20.0"
   },
   "devDependencies": {

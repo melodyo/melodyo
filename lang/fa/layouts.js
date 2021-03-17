@@ -12,14 +12,14 @@ export default {
 	socials: [
 		{
 			icon: 'fab fa-linkedin-in',
-			link: 'https://www.linkedin.com/in/hamidne/'
+			link: 'https://www.linkedin.com/company/melodyo'
 		},
-		{ icon: 'fab fa-instagram', link: 'https://www.linkedin.com/in/hamidne/' },
+		{ icon: 'fab fa-github', link: 'https://github.com/melodyo' },
 		{
 			icon: 'fab fa-telegram-plane',
-			link: 'https://www.linkedin.com/in/hamidne/'
+			link: 'https://t.me/MelodyoOrg'
 		},
-		{ icon: 'fab fa-twitter', link: 'https://www.linkedin.com/in/hamidne/' }
+		{ icon: 'fab fa-twitter', link: 'https://twitter.com/MelodyoOrg' }
 	],
 	copyright:
 		'The use of grammatical content is unrestricted only for non-commercial purposes and with reference to the source. All rights reserved to Melodyo.'

@@ -1,11 +1,11 @@
-import css from './configs/css'
-import i18n from './configs/i18n'
-import head from './configs/head'
-import axios from './configs/axios'
-import build from './configs/build'
-import plugins from './configs/plugins'
-import modules from './configs/modules'
-import buildModules from './configs/buildModules'
+import css from './config/css'
+import i18n from './config/i18n'
+import head from './config/head'
+import axios from './config/axios'
+import build from './config/build'
+import plugins from './config/plugins'
+import modules from './config/modules'
+import buildModules from './config/buildModules'
 
 export default {
 	ssr: true,

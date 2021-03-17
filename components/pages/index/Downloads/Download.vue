@@ -15,6 +15,11 @@
 					<span>Get in</span>
 					<b>Myket Store</b>
 				</a>
+				<a :href="version && version.urls.apk" target="_blank" class="cta-three__btn">
+					<img src="~/assets/images/stores/download.png" alt="" />
+					<span>Get in</span>
+					<b>Direct Download</b>
+				</a>
 			</div>
 		</div>
 	</section>
@@ -22,9 +27,13 @@
 
 <script>
 import DownloadBackground from '~/components/pages/index/Downloads/DownloadBackground.vue'
+
 export default {
-	components: { DownloadBackground }
+	components: { DownloadBackground },
+	data: () => ({ version: null }),
+	created() {
+		this.$axios.$get('v1/version/last')
+			.then(({ data }) => (this.version = data))
+	}
 }
 </script>
-
-<style></style>

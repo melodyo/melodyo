@@ -6,6 +6,7 @@ import build from './config/build'
 import plugins from './config/plugins'
 import modules from './config/modules'
 import buildModules from './config/buildModules'
+import googleAnalytics from './config/googleAnalytics'
 
 export default {
 	ssr: true,
@@ -18,6 +19,7 @@ export default {
 	modules,
 	plugins,
 	buildModules,
+	googleAnalytics,
 
 	loading: { color: '#fff' }
 }

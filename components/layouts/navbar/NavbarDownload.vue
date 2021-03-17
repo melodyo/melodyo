@@ -2,7 +2,7 @@
 	<div class="main-nav__right">
 		<a
 			v-scroll-to="{
-				el: '#download-section',
+				el: '#download',
 				duration: 1000,
 				offset: -200
 			}"

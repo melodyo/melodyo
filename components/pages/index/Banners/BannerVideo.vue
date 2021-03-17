@@ -1,7 +1,7 @@
 <template>
 	<a
 		v-scroll-to="{
-			el: '#download-section',
+			el: '#download',
 			duration: 1000,
 			offset: -50
 		}"

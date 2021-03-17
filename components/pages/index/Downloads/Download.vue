@@ -1,5 +1,5 @@
 <template>
-	<section id="download-section" class="cta-three">
+	<section id="download" class="cta-three">
 		<download-background />
 		<div class="container text-center">
 			<h3 v-html="$t('pages.index.download.title')" />

@@ -60,7 +60,10 @@ export default {
 							icon: 'fab fa-linkedin',
 							link: 'https://www.linkedin.com/in/hamidne/'
 						},
-						{ icon: 'fab fa-github', link: 'https://github.com/hamidne' }
+						{
+							icon: 'fab fa-github',
+							link: 'https://github.com/hamidne'
+						}
 					]
 				},
 				{
@@ -72,7 +75,10 @@ export default {
 							icon: 'fab fa-linkedin',
 							link: 'https://www.linkedin.com/in/mohammadne/'
 						},
-						{ icon: 'fab fa-github', link: 'https://github.com/mohammadne' }
+						{
+							icon: 'fab fa-github',
+							link: 'https://github.com/mohammadne'
+						}
 					]
 				}
 			]
@@ -140,8 +146,7 @@ export default {
 		},
 		download: {
 			title:
-				'برنامه امروز ما را دانلود کنید و <br /> تجربه امکانات بی پایان را تجربه کنید',
-			subtitle: 'و با یک آزمایش 1 ماهه رایگان برای تجارت خود شروع کنید'
+				'برنامه امروز ما را دانلود کنید و <br /> تجربه امکانات بی پایان را تجربه کنید'
 		},
 		email: {
 			input: 'آدرس ایمیل خود را وارد کنید',

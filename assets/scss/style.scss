@@ -2778,12 +2778,12 @@ a {
 	right: 0;
 }
 .cta-three__btn-wrap {
-	display: -webkit-box;
 	display: flex;
-	-webkit-box-pack: center;
-	justify-content: center;
-	-webkit-box-align: center;
 	align-items: center;
+	justify-content: center;
+	@media screen and (max-width: 768px) {
+		flex-direction: column;
+	}
 }
 .cta-three__btn {
 	border-radius: 5px;
@@ -2910,9 +2910,12 @@ a {
 		background-clip: text;
 		-webkit-text-fill-color: transparent;
 	}
-}
-.cta-three__btn + .cta-three__btn {
-	margin-left: 20px;
+	+ .cta-three__btn {
+		margin-left: 20px;
+		@media screen and (max-width: 768px) {
+			margin: 20px 0 0;
+		}
+	}
 }
 .funfact-one {
 	position: relative;

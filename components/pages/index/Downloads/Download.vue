@@ -3,7 +3,6 @@
 		<download-background />
 		<div class="container text-center">
 			<h3 v-html="$t('pages.index.download.title')" />
-			<p v-text="$t('pages.index.download.subtitle')" />
 			<div class="cta-three__btn-wrap">
 				<a href="https://cafebazaar.ir/app/com.melodyo" target="_blank" class="cta-three__btn">
 					<img src="~/assets/images/stores/cafebazar.png" alt="" />

@@ -1,5 +1,5 @@
 # Dockerfile
-FROM node:14-alpine
+FROM node:15-alpine
 
 # create destination directory
 RUN mkdir -p /app

@@ -1,7 +1,7 @@
 {
   "name": "melodyo",
-  "version": "1.0.0",
-  "description": "My swell Nuxt.js project",
+  "version": "0.1.0",
+  "description": "Melodyo Instrumental Music App",
   "author": "HamidNE",
   "private": true,
   "scripts": {

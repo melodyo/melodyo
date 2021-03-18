@@ -5,10 +5,6 @@ FROM node:15-alpine
 RUN mkdir -p /app
 WORKDIR /app
 
-# update and install dependency
-RUN apk update && apk upgrade
-RUN apk add git
-
 # install packages
 COPY package.json .
 COPY yarn.lock .

@@ -1,4 +1,5 @@
 import css from './config/css'
+import gtm from './config/gtm'
 import i18n from './config/i18n'
 import head from './config/head'
 import axios from './config/axios'
@@ -12,6 +13,7 @@ export default {
 	ssr: true,
 
 	css,
+	gtm,
 	i18n,
 	head,
 	axios,

@@ -11,7 +11,7 @@ import googleAnalytics from './config/googleAnalytics'
 
 export default {
 	ssr: true,
-	target: 'static',
+	target: 'server',
 
 	css,
 	gtm,

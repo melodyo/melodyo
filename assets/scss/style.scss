@@ -2778,11 +2778,11 @@ a {
 	right: 0;
 }
 .cta-three__btn-wrap {
-	display: flex;
-	align-items: center;
-	justify-content: center;
+	display: grid;
+	gap: 20px;
+	grid-template-columns: 1fr 1fr 1fr 1fr;
 	@media screen and (max-width: 768px) {
-		flex-direction: column;
+		grid-template-columns: 1fr 1fr;
 	}
 }
 .cta-three__btn {
@@ -2792,7 +2792,6 @@ a {
 	transition: all 500ms ease;
 	position: relative;
 	text-align: left;
-	width: 216px;
 	position: relative;
 	height: 82px;
 	padding-left: 70px;
@@ -2909,12 +2908,6 @@ a {
 		-webkit-background-clip: text;
 		background-clip: text;
 		-webkit-text-fill-color: transparent;
-	}
-	+ .cta-three__btn {
-		margin-left: 20px;
-		@media screen and (max-width: 768px) {
-			margin: 20px 0 0;
-		}
 	}
 }
 .funfact-one {
@@ -4216,6 +4209,9 @@ a {
 	}
 }
 @media (max-width: 375px) {
+	.cta-three__btn-wrap {
+		grid-template-columns: 1fr;
+	}
 	.side-menu__block-inner {
 		max-width: 300px;
 	}

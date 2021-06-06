@@ -4,21 +4,10 @@
 		<div class="container text-center">
 			<h3 v-html="$t('pages.index.download.title')" />
 			<div class="cta-three__btn-wrap">
-				<a href="https://cafebazaar.ir/app/com.melodyo" target="_blank" class="cta-three__btn">
-					<img src="~/assets/images/stores/cafebazar.png" alt="" />
-					<span>Get in</span>
-					<b>Cafebazar</b>
-				</a>
-				<a href="https://myket.ir/app/com.melodyo" target="_blank" class="cta-three__btn">
-					<img src="~/assets/images/stores/myket.png" alt="" />
-					<span>Get in</span>
-					<b>Myket Store</b>
-				</a>
-				<a :href="version && version.urls.apk" target="_blank" class="cta-three__btn">
-					<img src="~/assets/images/stores/download.png" alt="" />
-					<span>Get in</span>
-					<b>Direct Download</b>
-				</a>
+				<download-item href="https://play.google.com/store/apps/details?id=com.melodyo" title="Google Play" image="play" />
+				<download-item href="https://myket.ir/app/com.melodyo" title="Myket Store" image="myket" />
+				<download-item href="https://cafebazaar.ir/app/com.melodyo" title="Cafebazar" image="cafebazar" />
+				<download-item :href="downloadUrl" title="Direct Download" image="download" />
 			</div>
 		</div>
 	</section>
@@ -26,10 +15,16 @@
 
 <script>
 import DownloadBackground from '~/components/pages/index/Downloads/DownloadBackground.vue'
+import DownloadItem from '~/components/pages/index/Downloads/DownloadItem'
 
 export default {
-	components: { DownloadBackground },
+	components: { DownloadItem, DownloadBackground },
 	data: () => ({ version: null }),
+	computed: {
+		downloadUrl() {
+			return this.version?.urls?.apk || ''
+		}
+	},
 	created() {
 		this.$axios.$get('v1/version/last')
 			.then(({ data }) => (this.version = data))

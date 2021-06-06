@@ -436,8 +436,4 @@
     .cta-three__btn-wrap {
         flex-wrap: wrap;
     }
-    .cta-three__btn + .cta-three__btn {
-        margin-left: 0;
-        margin-top: 20px;
-    }
 }

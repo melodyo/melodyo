@@ -10,7 +10,7 @@
 					<img :src="image(item)" class="mockup-image" :alt="item" />
 				</div>
 			</div>
-			<div class="app-shot-one__pagination-wrap">
+			<div class="app-shot-one__pagination-wrap mt-3">
 				<div class="swiper-pagination" />
 			</div>
 		</div>
@@ -23,20 +23,13 @@ import Swiper from 'swiper'
 export default {
 	data: () => ({
 		images: [
-			'home',
-			'splash',
-			'profile',
-			'playlist',
-			'artists',
-			'albums',
-			'category',
-			'play',
-			'album',
-			'playlist-create',
-			'login',
-			'intro',
-			'artist',
-			'album-d'
+			'login-d',
+			'1-feed-d',
+			'artist-l',
+			'categories-d',
+			'category-l',
+			'search-l',
+			'theme-d'
 		]
 	}),
 	mounted() {
@@ -73,7 +66,7 @@ export default {
 	},
 	methods: {
 		image(name) {
-			return require(`~/assets/images/app-shots/${name}.jpg`)
+			return require(`~/assets/images/app-shots/${name}.png`)
 		}
 	}
 }
@@ -82,11 +75,6 @@ export default {
 <style lang="scss" scoped>
 .swiper-slide img {
 	width: 100%;
-}
-.app-shot-one__carousel {
-	&:before {
-		background-image: url(~assets/images/app-shots/app-screen-moc6.png);
-	}
 }
 
 .mockup-image {

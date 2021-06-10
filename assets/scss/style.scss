@@ -2600,10 +2600,8 @@ a {
 	}
 	&:dir(rtl) {
 		right: -190px;
-		transform: rotateY(180deg);
 	}
 	img {
-		-webkit-animation: ImgBounce 5s ease-in-out 0s infinite alternate;
 		animation: ImgBounce 5s ease-in-out 0s infinite alternate;
 	}
 }
@@ -2788,20 +2786,17 @@ a {
 .cta-three__btn {
 	border-radius: 5px;
 	color: $color_2;
-	-webkit-transition: all 500ms ease;
 	transition: all 500ms ease;
 	position: relative;
-	text-align: left;
-	position: relative;
 	height: 82px;
-	padding-left: 70px;
-	display: -webkit-box;
+	&:dir(rtl) {
+		padding-right: 10%;
+	}
+	&:dir(ltr) {
+		padding-left: 10%;
+	}
 	display: flex;
-	-webkit-box-orient: vertical;
-	-webkit-box-direction: normal;
-	flex-direction: column;
-	-webkit-box-pack: center;
-	justify-content: center;
+	align-items: center;
 	overflow: hidden;
 	background-image: -webkit-gradient(
 		linear,
@@ -2859,7 +2854,6 @@ a {
 		-webkit-transform-origin: right;
 		transform-origin: right;
 		background-color: $background_color_1;
-		-webkit-transition: -webkit-transform 500ms ease;
 		transition: -webkit-transform 500ms ease;
 		transition: transform 500ms ease;
 		transition: transform 500ms ease, -webkit-transform 500ms ease;
@@ -2869,45 +2863,19 @@ a {
 		font-weight: bold;
 		line-height: 1em;
 		position: relative;
-		display: block;
 		z-index: 10;
-		-webkit-transition: all 500ms ease;
 		transition: all 500ms ease;
 	}
 	b {
 		font-weight: bold;
 		font-size: 18px;
 		line-height: 1em;
-		display: block;
 		z-index: 10;
 		position: relative;
-		-webkit-transition: all 500ms ease;
 		transition: all 500ms ease;
 	}
 	img {
-		position: absolute;
 		z-index: 10;
-		top: 50%;
-		left: 30px;
-		width: 30px;
-		-webkit-transform: translateY(-50%);
-		transform: translateY(-50%);
-		font-size: 30px;
-		background-image: -webkit-gradient(
-			linear,
-			right top,
-			left top,
-			from(var(--thm-base)),
-			to(var(--thm-primary))
-		);
-		background-image: linear-gradient(
-			-90deg,
-			var(--thm-base) 0%,
-			var(--thm-primary) 100%
-		);
-		-webkit-background-clip: text;
-		background-clip: text;
-		-webkit-text-fill-color: transparent;
 	}
 }
 .funfact-one {
@@ -3762,20 +3730,6 @@ a {
 		padding-top: 100.5px;
 		padding-bottom: 100.5px;
 		margin-top: -20px;
-		&:before {
-			content: '';
-			position: absolute;
-			top: 50%;
-			left: 50%;
-			transform: translate(-50%, -45%);
-			background-image: url(~assets/images/app-shots/app-screen-moc6.png);
-			background-position: center center;
-			background-repeat: no-repeat;
-			width: 305px;
-			height: 651px;
-			background-size: 100% auto;
-			box-shadow: 0px 0px 60px 0px rgba(5, 5, 6, 0.05);
-		}
 		.owl-dots {
 			position: absolute;
 			bottom: -60px;
@@ -3848,15 +3802,6 @@ a {
 			transition: -webkit-transform 0.4s ease;
 			transition: transform 0.4s ease;
 			transition: transform 0.4s ease, -webkit-transform 0.4s ease;
-		}
-	}
-}
-.page-id-1940 {
-	.app-shot-one {
-		.app-shot-one__carousel {
-			&:before {
-				background-image: url(~assets/images/app-shots/app-screen-moc6.png);
-			}
 		}
 	}
 }
@@ -4243,26 +4188,6 @@ a {
 		left: 50%;
 		-webkit-transform: translateY(-50%) translateX(50%);
 		transform: translateY(-50%) translateX(50%);
-	}
-}
-@media (max-width: 1440px) {
-	.app-shot-one {
-		.app-shot-one__carousel {
-			&:before {
-				-webkit-transform: translate(-50%, -49%) scaleY(0.95);
-				transform: translate(-50%, -49%) scaleY(0.95);
-			}
-		}
-	}
-}
-@media (max-width: 1280px) {
-	.app-shot-one {
-		.app-shot-one__carousel {
-			&:before {
-				-webkit-transform: translate(-50%, -49%) scale(0.8);
-				transform: translate(-50%, -49%) scale(0.8);
-			}
-		}
 	}
 }
 @media (max-width: 1760px) {

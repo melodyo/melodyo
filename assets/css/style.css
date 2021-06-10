@@ -4088,7 +4088,7 @@ a:visited {
 	left: 50%;
 	-webkit-transform: translate(-50%, -45%);
 	transform: translate(-50%, -45%);
-	background-image: url(~assets/images/app-shots/app-screen-moc6.png);
+	background-image: url(~assets/images/app-shots/iphone-border.png);
 	background-position: center center;
 	background-repeat: no-repeat;
 	width: 305px;
@@ -4098,7 +4098,7 @@ a:visited {
 }
 
 .page-id-1940 .app-shot-one .app-shot-one__carousel:before {
-	background-image: url(~assets/images/app-shots/app-screen-moc6.png);
+	background-image: url(~assets/images/app-shots/iphone-border.png);
 }
 
 @media (max-width: 1440px) {

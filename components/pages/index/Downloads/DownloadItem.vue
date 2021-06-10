@@ -1,8 +1,10 @@
 <template>
 	<a :href="href" target="_blank" class="cta-three__btn">
 		<img :src="imagePath" alt="" />
-		<span>Get in</span>
-		<b v-text="title" />
+		<div class="d-flex flex-column align-items-baseline mx-3">
+			<span v-text="$t('attributes.get-in')" />
+			<b class="mt-2" v-text="title" />
+		</div>
 	</a>
 </template>
 <script>

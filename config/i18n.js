@@ -14,6 +14,5 @@ export default {
 	seo: true,
 	lazy: true,
 	langDir: 'lang/',
-	defaultLocale: 'en',
-	detectBrowserLanguage: false
+	defaultLocale: 'en'
 }

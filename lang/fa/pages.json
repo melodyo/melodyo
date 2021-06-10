@@ -1,0 +1,152 @@
+{
+  "index": {
+    "banner": {
+      "discover": "کاوش موارد بیشتر",
+      "subtitle": "دسترسی نامحدود به تعداد زیادی از موسیقی بی کلام",
+      "title": "پخش موسیقی <br /> هر روز با <br /> ملودیو"
+    },
+    "category": {
+      "description": "روز خوب خود را با گوش دادن به موسیقی بی کلام از طریق ملودیو سپری کنید.",
+      "discover": "کاوش موارد بیشتر",
+      "items": [
+        "کاملا رایگان",
+        "رابط کاربری حرفه ای",
+        "مجموعه ای بزرگ از موسیقی"
+      ],
+      "subtitle": "بهترین برنامه",
+      "title": "Powerful application for instrumental musics"
+    },
+    "download": {
+      "title": "Download our App Today & <br /> Experience Endless Possibilities"
+    },
+    "email": {
+      "input": "Enter your email address",
+      "register": "Register Now"
+    },
+    "faq": {
+      "questions": [
+        {
+          "answer": "بله کاملا، تمام موسيقي ها رایگان و شما به آن ها دسترسي دارید.",
+          "question": "آیا موسیقی های ملودیو رایگان می باشد؟"
+        },
+        {
+          "answer": "بله، شما می توانید لیست پخش و یا آلبوم خود را از طریق دستورات هدفون و هدست اداره کند.",
+          "question": "آیا دستورانت هدفون را پشتیبانی می کند؟"
+        },
+        {
+          "answer": "نسخه اندروید در عمل است و نسخه iOS در حال توسعه است.",
+          "question": "آیا برای هر دو سیستم عامل اندروید و iOS در دسترس است؟"
+        }
+      ],
+      "subtitle": "Frequently Asked Questions",
+      "title": "ميخواي يه چيزي <br /> از ملودیو بپرسي؟"
+    },
+    "mockup": {
+      "images": [
+        "خانه",
+        "splash",
+        "پروفایل",
+        "playlist",
+        "artists",
+        "albums",
+        "category",
+        "play",
+        "album",
+        "playlist-create",
+        "ورود",
+        "intro",
+        "artist",
+        "album-d"
+      ],
+      "subtitle": "تصاویر برنامه",
+      "title": "پرداخت <br />رابط کاربری ما"
+    },
+    "services": {
+      "items": [
+        {
+          "animation": "fadeInLeft",
+          "description": "ملودیو همراه با بسیاری از ویژگی های شگفت انگیز، سادگی و تیم قدرتمند می آید",
+          "icon": "apton-icon-computer-graphic",
+          "title": "لحظه های زیبای خود را بسازید"
+        },
+        {
+          "animation": "fadeInDown",
+          "description": "یافتن طیف وسیعی از نوازندگان، و لذت بردن از آن",
+          "icon": "apton-icon-development",
+          "title": "دسترسی از هر جایی"
+        },
+        {
+          "animation": "fadeInUp",
+          "description": "ساده ترین راه برای دیدن و به اشتراک گذاری لحظات با دوستان",
+          "icon": "apton-icon-development1",
+          "title": "رابط کاربری ساده، تجربه کاربری عالی"
+        },
+        {
+          "animation": "fadeInRight",
+          "description": "موسیقی ها را بر اساس دسته بندی، برچسب ها و با قابلیت جستجوی قدرتمند کشف کنید",
+          "icon": "apton-icon-responsive",
+          "title": "لحظات را با دوستان به اشتراک بگذارید"
+        }
+      ],
+      "subtitle": "ملودیو بهترین <br />امکانات به شما<br /> ارائه می دهد",
+      "title": "فهرست ویژگی‌ها"
+    },
+    "team": {
+      "members": [
+        {
+          "bio": "توسعه‌دهنده فول‌استک",
+          "image": "hamidne",
+          "name": "حمید نصر",
+          "socials": [
+            {
+              "icon": "fab fa-linkedin",
+              "link": "https://www.linkedin.com/in/hamidne/"
+            },
+            {
+              "icon": "fab fa-github",
+              "link": "https://github.com/hamidne"
+            }
+          ]
+        },
+        {
+          "bio": "توسعه دهنده موبایل",
+          "image": "mohammadne",
+          "name": "محمد نصر",
+          "socials": [
+            {
+              "icon": "fab fa-linkedin",
+              "link": "https://www.linkedin.com/in/mohammadne/"
+            },
+            {
+              "icon": "fab fa-github",
+              "link": "https://github.com/mohammadne"
+            }
+          ]
+        }
+      ],
+      "subtitle": "افراد متخصص",
+      "title": "اعضای تیم"
+    },
+    "testimonials": {
+      "details": [
+        {
+          "description": "با ملودیو، پیدا کردن موسیقی مناسب و یا پادکست برای هر لحظه آسان است.",
+          "image": "mohammad-motamedi",
+          "name": "محمد معتمدی"
+        },
+        {
+          "description": "میلیون ها نفر از آهنگ ها و قسمت در ملودیو وجود دارد. پس چه پشت فرمان باشید، کار کنید، مهمانی یا آرامش بخش باشید، موسیقی مناسب یا پادکست همیشه در نوک انگشتان شماست. انتخاب آنچه شما می خواهید برای گوش دادن به, و یا اجازه دهید ملودیو شما تعجب.",
+          "image": "arya-aziminejad",
+          "name": "آریا عظیمی‌نژاد"
+        },
+        {
+          "description": "شما همچنین می توانید از طریق مجموعه ای از دوستان، هنرمندان، و افراد مشهور فهرست، و یا ایجاد یک ایستگاه رادیویی و فقط نشستن.",
+          "image": "mohammad-reza-shajarian",
+          "name": "محمدرضا شجریان"
+        }
+      ],
+      "subtitle": "توصیفات ما",
+      "title": "مشتریان ما درباره چه چیزی <br /> صحبت می کنند"
+    }
+  }
+}

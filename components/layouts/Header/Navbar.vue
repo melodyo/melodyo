@@ -6,6 +6,7 @@
 		<div class="container-fluid">
 			<navbar-brand />
 			<navbar-items />
+			<navbar-language class="d-none d-md-flex mr-3" />
 			<navbar-download />
 		</div>
 	</header>
@@ -15,9 +16,10 @@
 import NavbarBrand from '~/components/layouts/Header/NavbarBrand.vue'
 import NavbarItems from '~/components/layouts/Header/NavbarItems.vue'
 import NavbarDownload from '~/components/layouts/Header/NavbarDownload.vue'
+import NavbarLanguage from '~/components/layouts/Header/NavbarLanguage'
 
 export default {
-	components: { NavbarBrand, NavbarItems, NavbarDownload },
+	components: { NavbarLanguage, NavbarBrand, NavbarItems, NavbarDownload },
 	data: () => ({ scrolled: false }),
 	mounted() {
 		document.addEventListener('scroll', this.handleScroll)

@@ -3,14 +3,15 @@
 		<nuxt-link :to="localePath({ name: 'index' })">
 			<img src="~/assets/images/logo.jpg" class="rounded" width="56" alt="" />
 		</nuxt-link>
+		<navbar-language class="d-flex d-md-none" />
 		<span class="side-menu__toggler">
 			<i class="fa fa-bars" />
 		</span>
 	</div>
 </template>
-
 <script>
-export default {}
+import NavbarLanguage from '~/components/layouts/Header/NavbarLanguage'
+export default {
+	components: { NavbarLanguage }
+}
 </script>
-
-<style lang="scss" scoped></style>

@@ -12,9 +12,9 @@
 </template>
 
 <script>
-import NavbarBrand from '~/components/layouts/navbar/NavbarBrand.vue'
-import NavbarItems from '~/components/layouts/navbar/NavbarItems.vue'
-import NavbarDownload from '~/components/layouts/navbar/NavbarDownload.vue'
+import NavbarBrand from '~/components/layouts/Header/NavbarBrand.vue'
+import NavbarItems from '~/components/layouts/Header/NavbarItems.vue'
+import NavbarDownload from '~/components/layouts/Header/NavbarDownload.vue'
 
 export default {
 	components: { NavbarBrand, NavbarItems, NavbarDownload },

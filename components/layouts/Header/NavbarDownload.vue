@@ -6,13 +6,10 @@
 				duration: 1000,
 				offset: -200
 			}"
+			href="#"
 			class="thm-btn main-nav__btn"
 		>
 			<span v-text="$t('layouts.navbar.download')" />
 		</a>
 	</div>
 </template>
-
-<script>
-export default {}
-</script>

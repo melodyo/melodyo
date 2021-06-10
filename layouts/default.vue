@@ -13,7 +13,7 @@
 </template>
 
 <script>
-import NavbarLayout from '~/components/layouts/navbar/Navbar.vue'
+import NavbarLayout from '~/components/layouts/Header/Navbar.vue'
 import FooterLayout from '~/components/layouts/Footer/Footer.vue'
 import PreLoader from '~/components/layouts/PreLoader.vue'
 import ScrollToTop from '~/components/layouts/ScrollToTop.vue'

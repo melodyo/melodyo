@@ -3,7 +3,7 @@
 		<div class="swiper-container">
 			<div class="swiper-wrapper">
 				<div
-					v-for="(item, index) in $t('pages.index.mockup.images')"
+					v-for="(item, index) in images"
 					:key="index"
 					class="swiper-slide"
 				>
@@ -21,6 +21,24 @@
 import Swiper from 'swiper'
 
 export default {
+	data: () => ({
+		images: [
+			'home',
+			'splash',
+			'profile',
+			'playlist',
+			'artists',
+			'albums',
+			'category',
+			'play',
+			'album',
+			'playlist-create',
+			'login',
+			'intro',
+			'artist',
+			'album-d'
+		]
+	}),
 	mounted() {
 		this.swiper = new Swiper('.swiper-container', {
 			observer: true,

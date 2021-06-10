@@ -105,23 +105,7 @@
 		},
 		"mockup": {
 			"title": "Checkout Our Application <br />Interface Look",
-			"subtitle": "Application Screenshots",
-			"images": [
-				"home",
-				"splash",
-				"profile",
-				"playlist",
-				"artists",
-				"albums",
-				"category",
-				"play",
-				"album",
-				"playlist-create",
-				"login",
-				"intro",
-				"artist",
-				"album-d"
-			]
+			"subtitle": "Application Screenshots"
 		},
 		"faq": {
 			"title": "Want to Ask Something <br /> From Appton?",

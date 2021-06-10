@@ -2,7 +2,7 @@
 	<div class="row justify-content-end">
 		<div class="col-lg-6">
 			<div class="cta-one__content">
-				<div class="block-title text-left">
+				<div class="block-title">
 					<p v-text="$t('pages.index.category.subtitle')" />
 					<h3 v-html="$t('pages.index.category.title')" />
 				</div>

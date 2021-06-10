@@ -14,14 +14,14 @@
         "مجموعه ای بزرگ از موسیقی"
       ],
       "subtitle": "بهترین برنامه",
-      "title": "Powerful application for instrumental musics"
+      "title": "نرم افزار قدرتمند برای موسیقی های بی کلام"
     },
     "download": {
-      "title": "Download our App Today & <br /> Experience Endless Possibilities"
+      "title": "برنامه ما را امروز دانلود کنید و امکانات بی پایان <br /> را تجربه کنید"
     },
     "email": {
-      "input": "Enter your email address",
-      "register": "Register Now"
+      "input": "آدرس ایمیل خود را وارد کنید.",
+      "register": "همین حالا ثبت نام کنید"
     },
     "faq": {
       "questions": [
@@ -38,26 +38,10 @@
           "question": "آیا برای هر دو سیستم عامل اندروید و iOS در دسترس است؟"
         }
       ],
-      "subtitle": "Frequently Asked Questions",
+      "subtitle": "سوالات متداول",
       "title": "ميخواي يه چيزي <br /> از ملودیو بپرسي؟"
     },
     "mockup": {
-      "images": [
-        "خانه",
-        "splash",
-        "پروفایل",
-        "playlist",
-        "artists",
-        "albums",
-        "category",
-        "play",
-        "album",
-        "playlist-create",
-        "ورود",
-        "intro",
-        "artist",
-        "album-d"
-      ],
       "subtitle": "تصاویر برنامه",
       "title": "پرداخت <br />رابط کاربری ما"
     },

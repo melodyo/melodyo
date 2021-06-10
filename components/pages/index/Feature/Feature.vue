@@ -4,7 +4,7 @@
 			<div class="row">
 				<div class="col-lg-6">
 					<div class="cta-two__content">
-						<div class="block-title text-left">
+						<div class="block-title">
 							<p>Feature List</p>
 							<h3>
 								Appton Providing You <br />

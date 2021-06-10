@@ -11,7 +11,7 @@
 
 				<div class="col-xl-6 d-flex">
 					<div class="my-auto">
-						<div class="block-title text-left">
+						<div class="block-title">
 							<p v-text="$t('pages.index.testimonials.subtitle')" />
 							<h3 v-html="$t('pages.index.testimonials.title')" />
 						</div>

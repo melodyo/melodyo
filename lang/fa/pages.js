@@ -109,12 +109,19 @@ export default {
 			subtitle: 'عکس های برنامه',
 			images: [
 				'home',
-				'most-view',
-				'detail-comment',
+				'splash',
+				'profile',
 				'playlist',
-				'play-music',
-				'recommend',
-				'user-guest'
+				'artists',
+				'albums',
+				'category',
+				'play',
+				'album',
+				'playlist-create',
+				'login',
+				'intro',
+				'artist',
+				'album-d'
 			]
 		},
 		faq: {

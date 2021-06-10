@@ -1,0 +1,38 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MockupCarousel.vue should render page 1`] = `
+"<div class=\\"app-shot-one__carousel\\">
+  <div class=\\"swiper-container\\">
+    <div class=\\"swiper-wrapper\\">
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"p\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"a\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"g\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"e\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"s\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\".\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"i\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"n\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"d\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"e\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"x\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\".\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"m\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"o\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"c\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"k\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"u\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"p\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\".\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"i\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"m\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"a\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"g\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"e\\" class=\\"mockup-image\\"></div>
+      <div class=\\"swiper-slide\\"><img src=\\"test-file-stub\\" alt=\\"s\\" class=\\"mockup-image\\"></div>
+    </div>
+    <div class=\\"app-shot-one__pagination-wrap\\">
+      <div class=\\"swiper-pagination\\"></div>
+    </div>
+  </div>
+</div>"
+`;

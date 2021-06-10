@@ -1,0 +1,25 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Testimonials.vue should render page 1`] = `
+"<section class=\\"testimonials-one\\">
+  <div class=\\"container\\">
+    <div class=\\"row\\">
+      <div class=\\"col-xl-6\\">
+        <div class=\\"testimonials-one__thumb-carousel-wrap\\">
+          <testimonials-qoute-stub></testimonials-qoute-stub>
+          <testimonials-images-stub></testimonials-images-stub>
+        </div>
+      </div>
+      <div class=\\"col-xl-6 d-flex\\">
+        <div class=\\"my-auto\\">
+          <div class=\\"block-title text-left\\">
+            <p>pages.index.testimonials.subtitle</p>
+            <h3>pages.index.testimonials.title</h3>
+          </div>
+          <testimonials-carousel-stub></testimonials-carousel-stub>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>"
+`;

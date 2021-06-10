@@ -1,0 +1,5 @@
+/dist
+/assets/js
+
+# Service worker
+sw.*

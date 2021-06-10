@@ -1,0 +1,260 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FaqAccrodion.vue should render page 1`] = `
+"<div class=\\"faq-accrodion wow fadeIn\\">
+  <div class=\\"accrodion active\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <div class=\\"accrodion-content\\">
+          <div class=\\"inner\\">
+            <p></p>
+          </div>
+        </div>
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+  <div class=\\"accrodion\\">
+    <div class=\\"accrodion-inner\\">
+      <div class=\\"accrodion-title\\">
+        <h4></h4>
+      </div>
+      <transition-stub name=\\"slide\\">
+        <!---->
+      </transition-stub>
+    </div>
+  </div>
+</div>"
+`;

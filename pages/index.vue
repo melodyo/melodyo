@@ -1,68 +1,40 @@
 <template>
-  <div class="container">
-    <div>
-      <logo />
-      <h1 class="title">
-        melodyo
-      </h1>
-      <h2 class="subtitle">
-        My swell Nuxt.js project
-      </h2>
-      <div class="links">
-        <a href="https://nuxtjs.org/" target="_blank" class="button--green">
-          Documentation
-        </a>
-        <a
-          href="https://github.com/nuxt/nuxt.js"
-          target="_blank"
-          class="button--grey"
-        >
-          GitHub
-        </a>
-      </div>
-    </div>
-  </div>
+	<div>
+		<banner />
+		<service />
+		<category />
+		<fun-fact />
+		<team />
+		<testimonials />
+		<mockup />
+		<faq />
+		<download />
+	</div>
 </template>
 
 <script>
-import Logo from '~/components/Logo.vue'
+import Faq from '~/components/pages/index/Faqs/Faq.vue'
+import Team from '~/components/pages/index/Team/Team.vue'
+// import Email from '~/components/pages/index/Emails/Email.vue'
+import Mockup from '~/components/pages/index/Mockups/Mockup.vue'
+import Banner from '~/components/pages/index/Banners/Banner.vue'
+import FunFact from '~/components/pages/index/FunFact/FunFact.vue'
+import Service from '~/components/pages/index/Service/Service.vue'
+import Category from '~/components/pages/index/Category/Category.vue'
+import Download from '~/components/pages/index/Downloads/Download.vue'
+import Testimonials from '~/components/pages/index/Testimonials/Testimonials.vue'
 
 export default {
-  components: {
-    Logo
-  }
+	components: {
+		Faq,
+		Team,
+		Mockup,
+		Banner,
+		FunFact,
+		Service,
+		Category,
+		Download,
+		Testimonials
+	}
 }
 </script>
-
-<style>
-.container {
-  margin: 0 auto;
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-}
-
-.title {
-  font-family: 'Quicksand', 'Source Sans Pro', -apple-system, BlinkMacSystemFont,
-    'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  display: block;
-  font-weight: 300;
-  font-size: 100px;
-  color: #35495e;
-  letter-spacing: 1px;
-}
-
-.subtitle {
-  font-weight: 300;
-  font-size: 42px;
-  color: #526488;
-  word-spacing: 5px;
-  padding-bottom: 15px;
-}
-
-.links {
-  padding-top: 15px;
-}
-</style>

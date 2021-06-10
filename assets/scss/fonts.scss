@@ -1,0 +1,16 @@
+@font-face {
+	font-family: 'Anjoman VF';
+	src: url('~assets/fonts/anjoman/AnjomanwebLightGX.woff') format('woff-variations'),
+	url('~assets/fonts/anjoman/AnjomanwebLightGX.woff') format('woff');
+	font-display: fallback;
+}
+
+@font-face {
+	font-family: Anjoman;
+	src: url('~assets/fonts/anjoman/Anjoman-Regular.woff') format('woff');
+}
+@font-face {
+	font-family: Anjoman;
+	src: url('~assets/fonts/anjoman/Anjoman-Bold.woff') format('woff');
+	font-weight: 700;
+}

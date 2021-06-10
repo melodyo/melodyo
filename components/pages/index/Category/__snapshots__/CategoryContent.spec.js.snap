@@ -1,0 +1,45 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CategoryContent.vue should render page 1`] = `
+"<div class=\\"row justify-content-end\\">
+  <div class=\\"col-lg-6\\">
+    <div class=\\"cta-one__content\\">
+      <div class=\\"block-title text-left\\">
+        <p>pages.index.category.subtitle</p>
+        <h3>pages.index.category.title</h3>
+      </div>
+      <div class=\\"cta-one__text\\">
+        <p>pages.index.category.description</p>
+      </div>
+      <ul class=\\"list-unstyled cta-one__list\\">
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>p</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>a</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>g</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>e</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>s</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>.</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>i</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>n</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>d</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>e</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>x</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>.</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>c</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>a</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>t</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>e</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>g</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>o</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>r</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>y</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>.</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>i</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>t</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>e</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>m</span></li>
+        <li><i class=\\"fa fa-check-circle\\"></i> <span>s</span></li>
+      </ul> <a href=\\"#\\" class=\\"thm-btn cta-one__btn\\"><span>pages.index.category.discover</span></a>
+    </div>
+  </div>
+</div>"
+`;

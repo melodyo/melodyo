@@ -1,0 +1,3 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BannerVideo.vue should render page 1`] = `"<a class=\\"banner-one__video video-popup\\"><i class=\\"fa fa-arrow-down\\"></i></a>"`;

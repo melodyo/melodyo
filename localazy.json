@@ -1,0 +1,12 @@
+{
+	"upload": {
+		"type": "json",
+		"files": {
+			"pattern": "lang/en/*.json",
+			"lang": "${autodetectLang}"
+		}
+	},
+	"download": {
+		"files": "lang/${lang}/${file}"
+	}
+}

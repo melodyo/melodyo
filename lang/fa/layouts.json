@@ -1,0 +1,46 @@
+{
+  "copyright": "استفاده از محتوای دستوری تنها برای مقاصد غیر تجاری و با اشاره به منبع، بدون محدودیت است. کلیه حقوق این سایت متعلق به شرکت ملودیو می باشد.",
+  "navbar": {
+    "download": "دانلود برنامه",
+    "items": [
+      {
+        "href": "بدنه",
+        "title": "خانه"
+      },
+      {
+        "href": ".service-one",
+        "title": "امکانات"
+      },
+      {
+        "href": ".team-one",
+        "title": "تیم"
+      },
+      {
+        "href": ".testimonials-one",
+        "title": "توصیفات"
+      },
+      {
+        "href": ".app-shot-one",
+        "title": "صفحات"
+      }
+    ]
+  },
+  "socials": [
+    {
+      "icon": "fab fa-linkedin-in",
+      "link": "https://www.linkedin.com/company/melodyo"
+    },
+    {
+      "icon": "fab fa-github",
+      "link": "https://github.com/melodyo"
+    },
+    {
+      "icon": "fab fa-telegram-plane",
+      "link": "https://t.me/MelodyoOrg"
+    },
+    {
+      "icon": "fab fa-twitter",
+      "link": "https://twitter.com/MelodyoOrg"
+    }
+  ]
+}

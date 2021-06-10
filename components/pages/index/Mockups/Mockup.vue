@@ -1,0 +1,104 @@
+<template>
+	<section class="app-shot-one">
+		<div class="container-fluid">
+			<div class="block-title text-center">
+				<p v-text="$t('pages.index.mockup.subtitle')" />
+				<h3 v-html="$t('pages.index.mockup.title')" />
+			</div>
+			<mockup-carousel />
+		</div>
+	</section>
+</template>
+
+<script>
+import MockupCarousel from '~/components/pages/index/Mockups/MockupCarousel.vue'
+
+export default {
+	components: { MockupCarousel }
+}
+</script>
+
+<style lang="scss">
+$background_color_7: #252c4b;
+.swiper-pagination {
+	position: relative;
+	left: auto;
+	bottom: auto;
+	text-align: left;
+	display: flex;
+	padding: 1rem 0;
+	justify-content: center;
+}
+.swiper-container-horizontal {
+	> .swiper-pagination-bullets {
+		.swiper-pagination-bullet {
+			margin: 0;
+		}
+	}
+}
+.swiper-pagination-bullet {
+	outline: none;
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background-color: $background_color_7;
+	opacity: 0.2;
+	margin: 0 0.3rem;
+	-webkit-transition: all 0.4s ease;
+	transition: all 0.4s ease;
+	position: relative;
+	&::before {
+		content: '';
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		-webkit-transform: scale(0);
+		transform: scale(0);
+		background-image: -webkit-gradient(
+			linear,
+			left top,
+			right top,
+			from(var(--thm-primary)),
+			to(var(--thm-base))
+		);
+		background-image: linear-gradient(
+			90deg,
+			var(--thm-primary) 0%,
+			var(--thm-base) 100%
+		);
+		-webkit-transform-origin: center;
+		transform-origin: center;
+		background-size: 100% 100%;
+		-webkit-transition: -webkit-transform 500ms ease;
+		transition: -webkit-transform 500ms ease;
+		transition: transform 500ms ease;
+		transition: transform 500ms ease, -webkit-transform 500ms ease;
+		z-index: 10;
+		display: block;
+		border-radius: 50%;
+	}
+	&:hover {
+		-webkit-transform: scale(1.5);
+		transform: scale(1.5);
+		opacity: 1;
+		&::before {
+			-webkit-transform: scale(1);
+			transform: scale(1);
+		}
+	}
+}
+.swiper-pagination-bullet-active {
+	-webkit-transform: scale(1.5);
+	transform: scale(1.5);
+	opacity: 1;
+	&::before {
+		-webkit-transform: scale(1);
+		transform: scale(1);
+	}
+}
+.app-shot-one__pagination-wrap {
+	width: 100%;
+	position: relative;
+}
+</style>

@@ -1,0 +1,12 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Download.vue should render page 1`] = `
+"<section id=\\"download-section\\" class=\\"cta-three\\">
+  <download-background-stub></download-background-stub>
+  <div class=\\"container text-center\\">
+    <h3>pages.index.download.title</h3>
+    <p>pages.index.download.subtitle</p>
+    <div class=\\"cta-three__btn-wrap\\"><a href=\\"https://cafebazaar.ir/app/com.melodyo\\" target=\\"_blank\\" class=\\"cta-three__btn\\"><img src=\\"test-file-stub\\" alt=\\"\\"> <span>Get in</span> <b>Cafebazar</b></a> <a href=\\"https://myket.ir/app/com.melodyo\\" target=\\"_blank\\" class=\\"cta-three__btn\\"><img src=\\"test-file-stub\\" alt=\\"\\"> <span>Get in</span> <b>Myket Store</b></a></div>
+  </div>
+</section>"
+`;

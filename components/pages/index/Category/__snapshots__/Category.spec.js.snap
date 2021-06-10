@@ -1,0 +1,11 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Category.vue should render page 1`] = `
+"<section class=\\"cta-one\\">
+  <category-shape-stub></category-shape-stub>
+  <div class=\\"container\\">
+    <category-image-stub></category-image-stub>
+    <category-content-stub></category-content-stub>
+  </div>
+</section>"
+`;

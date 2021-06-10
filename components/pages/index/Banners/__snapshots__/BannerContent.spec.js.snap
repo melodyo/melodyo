@@ -1,0 +1,12 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BannerContent.vue should render page 1`] = `
+"<div class=\\"row\\">
+  <div class=\\"col-lg-7\\">
+    <div class=\\"banner-one__content\\">
+      <h3>pages.index.banner.title</h3>
+      <p>pages.index.banner.subtitle</p> <a href=\\"#\\" class=\\"thm-btn banner-one__btn\\"><span>pages.index.banner.discover</span></a>
+    </div>
+  </div>
+</div>"
+`;

@@ -1,0 +1,14 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Team.vue should render page 1`] = `
+"<section class=\\"team-one\\">
+  <team-shape-stub></team-shape-stub>
+  <div class=\\"container\\">
+    <div class=\\"block-title text-center\\">
+      <p>pages.index.team.subtitle</p>
+      <h3>pages.index.team.title</h3>
+    </div>
+    <team-members-stub></team-members-stub>
+  </div>
+</section>"
+`;

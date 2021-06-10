@@ -19,4 +19,14 @@ $ yarn start
 $ yarn generate
 ```
 
+
+## i18n Config
+
+first step create new `localazy.keys.json` file and put readKey and writeKey to this
+```bash
+localazy upload -k localazy.keys.json
+
+localazy download -k localazy.keys.json
+```
+
 For detailed explanation on how things work, check out [Nuxt.js docs](https://nuxtjs.org).

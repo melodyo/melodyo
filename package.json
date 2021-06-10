@@ -1,7 +1,7 @@
 {
   "name": "melodyo",
-  "version": "1.0.0",
-  "description": "My swell Nuxt.js project",
+  "version": "0.1.0",
+  "description": "Melodyo Instrumental Music App",
   "author": "HamidNE",
   "private": true,
   "scripts": {
@@ -9,29 +9,36 @@
     "build": "nuxt build",
     "start": "nuxt start",
     "generate": "nuxt generate",
-    "lint": "eslint --ext .js,.vue --ignore-path .gitignore .",
+    "lint": "eslint --ext .js,.vue .",
     "test": "jest"
   },
   "dependencies": {
-    "nuxt": "^2.0.0",
-    "@nuxtjs/axios": "^5.3.6",
-    "@nuxtjs/pwa": "^3.0.0-0",
-    "@nuxtjs/dotenv": "^1.4.0"
+    "@nuxtjs/axios": "^5.13.6",
+    "@nuxtjs/dotenv": "^1.4.1",
+    "@nuxtjs/gtm": "^2.4.0",
+    "@nuxtjs/pwa": "3.3.5",
+    "nuxt": "^2.15.6",
+    "nuxt-i18n": "^6.27.0",
+    "swiper": "^5.4.5",
+    "ufo": "^0.7.5",
+    "vue-scrollto": "^2.20.0"
   },
   "devDependencies": {
-    "@nuxtjs/eslint-config": "^2.0.0",
-    "@nuxtjs/eslint-module": "^1.0.0",
-    "babel-eslint": "^10.0.1",
-    "eslint": "^6.1.0",
-    "eslint-plugin-nuxt": ">=0.4.2",
-    "eslint-config-prettier": "^6.10.0",
-    "eslint-plugin-prettier": "^3.1.2",
-    "prettier": "^1.19.1",
-    "@nuxtjs/stylelint-module": "^3.1.0",
-    "stylelint": "^10.1.0",
-    "@vue/test-utils": "^1.0.0-beta.27",
-    "babel-jest": "^24.1.0",
-    "jest": "^24.1.0",
-    "vue-jest": "^4.0.0-0"
+    "@babel/core": "^7.14.3",
+    "@babel/eslint-parser": "^7.14.4",
+    "@nuxt/types": "^2.15.6",
+    "@nuxtjs/eslint-config": "^6.0.1",
+    "@nuxtjs/eslint-module": "^3.0.2",
+    "@nuxtjs/google-analytics": "^2.4.0",
+    "@nuxtjs/stylelint-module": "^4.0.0",
+    "@vue/test-utils": "^1.2.0",
+    "babel-jest": "^27.0.2",
+    "eslint": "^7.28.0",
+    "eslint-plugin-nuxt": ">=2.0.0",
+    "jest": "^27.0.4",
+    "node-sass": "^5.0.0",
+    "sass-loader": "^10.1.1",
+    "stylelint": "^13.13.1",
+    "vue-jest": "^4.0.1"
   }
 }

@@ -1,0 +1,12 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Banner.vue should render page 1`] = `
+"<section class=\\"banner-one\\">
+  <banner-background-stub></banner-background-stub>
+  <div class=\\"container\\">
+    <banner-video-stub></banner-video-stub>
+    <banner-mockup-stub></banner-mockup-stub>
+    <banner-content-stub></banner-content-stub>
+  </div>
+</section>"
+`;

@@ -14,10 +14,10 @@ module.exports = {
 	],
 	plugins: [
 	],
-	// add your custom rules here
 	rules: {
 		indent: ['error', 'tab'],
 		'vue/html-indent': ['error', 'tab'],
+		'vue/multi-word-component-names': 0,
 		'no-tabs': ['error', { allowIndentationTabs: true }],
 		'space-before-function-paren': ['error', 'never'],
 		'vue/html-self-closing': [
